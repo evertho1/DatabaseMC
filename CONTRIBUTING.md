@@ -47,4 +47,4 @@ Fill in what you know and leave the rest empty. A maintainer turns the issue int
 
 ## License
 
-By contributing you agree that data and text go under [CC BY 4.0](LICENSE-DATA) and code under [MIT](LICENSE), the same as the rest of the repo.
+By contributing you agree that your data, text and code go under the [MIT License](LICENSE), the same as the rest of the repo.

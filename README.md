@@ -11,8 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-3c4a5c?style=flat-square"></a>
-  <a href="LICENSE-DATA"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-5fa04e?style=flat-square"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-5fa04e?style=flat-square"></a>
   <img alt="Loaders: Forge, NeoForge, Fabric" src="https://img.shields.io/badge/loaders-Forge%20%C2%B7%20NeoForge%20%C2%B7%20Fabric-8b5e3c?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="Contributions welcome" src="https://img.shields.io/badge/contributions-welcome-c9a36b?style=flat-square"></a>
 </p>
@@ -151,4 +150,6 @@ See [`data/sources.csv`](data/sources.csv). Re-read a mined source when it chang
 
 ## License
 
-Code (`scripts/`): [MIT](LICENSE). Data and text: [CC BY 4.0](LICENSE-DATA). Third-party names and labels stay under their owners' terms.
+Everything here (data, text and scripts) is under the [MIT License](LICENSE): use it in your mods, launchers, tools and sites, commercial or not. Third-party names and labels stay under their owners' terms.
+
+**Using the data?** Please link back to DatabaseMC (for example *"Mod data from [DatabaseMC](https://github.com/evertho1/DatabaseMC)"*). It is not a legal requirement beyond the MIT notice, but it helps more people find the project and add what they know.

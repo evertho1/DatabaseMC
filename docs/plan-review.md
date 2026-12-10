@@ -8,7 +8,7 @@ The per-reader detail files were working notes and are not published; what came 
 
 | Item | Where |
 |---|---|
-| Rename to DatabaseMC; MIT for code, CC BY 4.0 for data | repo |
+| Rename to DatabaseMC; MIT for code, CC BY 4.0 for data (changed 2026-12-10: MIT for everything) | repo |
 | Error signatures with one fixture each | `data/error-signatures.csv`, `mcscan log` |
 | Cases with evidence and result | `data/cases.csv` |
 | Environment, pack and source tables | `data/` |
