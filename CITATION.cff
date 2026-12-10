@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use DatabaseMC data in a mod, tool, site or article, please cite it as below."
+title: "DatabaseMC: measured per-mod data for Minecraft Java modpacks"
+type: dataset
+authors:
+  - alias: evertho1
+  - name: "DatabaseMC contributors"
+repository-code: "https://github.com/evertho1/DatabaseMC"
+url: "https://github.com/evertho1/DatabaseMC"
+abstract: >-
+  Per-mod data gathered while optimizing real Minecraft Java modpacks and servers:
+  RAM weight, client/server side, mod conflicts, flagged mods, error signatures,
+  host notes and pack write-ups, each with its evidence and confidence level.
+keywords:
+  - minecraft
+  - modpack
+  - minecraft-mods
+  - performance
+  - forge
+  - neoforge
+  - fabric
+  - dataset
+license: MIT
+date-released: "2026-12-10"

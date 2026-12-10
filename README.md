@@ -152,4 +152,4 @@ See [`data/sources.csv`](data/sources.csv). Re-read a mined source when it chang
 
 Everything here (data, text and scripts) is under the [MIT License](LICENSE): use it in your mods, launchers, tools and sites, commercial or not. Third-party names and labels stay under their owners' terms.
 
-**Using the data?** Please link back to DatabaseMC (for example *"Mod data from [DatabaseMC](https://github.com/evertho1/DatabaseMC)"*). It is not a legal requirement beyond the MIT notice, but it helps more people find the project and add what they know.
+**Using the data?** Please link back to DatabaseMC (for example *"Mod data from [DatabaseMC](https://github.com/evertho1/DatabaseMC)"*), or use **Cite this repository** in the sidebar. It is not a legal requirement beyond the MIT notice, but it helps more people find the project and add what they know.
