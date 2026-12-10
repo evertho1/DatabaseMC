@@ -1,0 +1,2 @@
+[12:00:05] [Render thread/ERROR] [ImmediatelyFast/]: Failed to initialize Iris compatibility. Try updating Iris and ImmediatelyFast before reporting this on GitHub
+Caused by: java.lang.ClassNotFoundException: net.coderbot.iris.vertices.ImmediateState

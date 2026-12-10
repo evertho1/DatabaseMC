@@ -1,0 +1,1 @@
+java.lang.OutOfMemoryError: Cannot reserve 4194304 bytes of direct buffer memory (allocated: 1000, limit: 1000)

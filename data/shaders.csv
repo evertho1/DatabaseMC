@@ -1,0 +1,5 @@
+shader,shader_version,mc_version,loader,shader_mod,pack,mod_count,gpu,resolution,render_distance,fps_avg,fps_1pct_low,free_ram_mb,flywheel,notes,date
+none,,1.20.1,forge,oculus,kitchensink,340,RTX 3050 6GB Laptop,1280x720,10,147-178,45-49,825,indirect,Baseline. PC had <1 GB free; an earlier run with spare RAM gave 197-214 / 70-83.,2026-12-03
+MakeUp-UltraFast,9.6a,1.20.1,forge,oculus,kitchensink,340,RTX 3050 6GB Laptop,1280x720,10,76-101,27-35,1482,off,Lightest tested. Heap peak 5445 MB (same as no shader).,2026-12-03
+Complementary Unbound,r5.10,1.20.1,forge,oculus,kitchensink,340,RTX 3050 6GB Laptop,1280x720,10,67-77,29-39,982,off,BIOME_* uniform errors in log are harmless. Heap peak 5498 MB.,2026-12-03
+Bliss,,1.20.1,fabric,iris,Updated Pack,271,RTX 3050 6GB Laptop,1280x720,,86-116,27-52,,,"86-102 on the surface, 116 in the Nether.",2026-12

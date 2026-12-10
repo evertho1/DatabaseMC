@@ -1,0 +1,2 @@
+[12:00:00] [main/ERROR]: Found duplicate mods:
+	Mod ID: 'examplemod' from mod files: examplemod-1.0.jar, examplemod-1.1.jar

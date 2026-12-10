@@ -1,0 +1,64 @@
+loader,mc_version,mod_id,name,side,tier,note,source
+forge,1.20.1,embeddium,Embeddium,client,core,+Oculus for shaders,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,modernfix,ModernFix,both,core,enable dynamic_resources,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,ferritecore,FerriteCore,both,core,,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,alltheleaks,AllTheLeaks,both,core,CurseForge only,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,immediatelyfast,ImmediatelyFast,client,core,experimental_screen_batching=true,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,entityculling,Entity Culling,client,core,,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,obe,Optimized Block Entities,client,core,,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,culllessleaves,Cull Less Leaves Reforged,client,core,with Connector use Fabric Cull Less Leaves 1.4.0,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,radium,Radium (Re-Reforged),server,core,Lithium port; replaces Canary,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,badoptimizations,BadOptimizations,both,user,user's list,user list 2026-12-03
+forge,1.20.1,dynamic_fps,Dynamic FPS,client,user,,user list
+forge,1.20.1,gnetum,Gnetum,client,user,user's config in skill assets,user list 2026-12-03
+forge,1.20.1,ixeris,Ixeris,client,user,,user list 2026-12-03
+forge,1.20.1,createbetterfps,Create Better FPS,client,user,only with Create + Oculus + Embeddium,user list 2026-12-03
+forge,1.20.1,despawntweaks,Despawn Tweaks,server,user,needs TxniLib,user list 2026-12-03
+forge,1.20.1,ksyxis,Ksyxis,both,user,removes spawn chunks,user list 2026-12-03
+forge,1.20.1,quick_pack,QuickPack,client,user,CurseForge only,user list 2026-12-03
+forge,1.20.1,gbf,GeckolibBetterFPS,client,user,only with GeckoLib 4.8.4+ and Embeddium,user list 2026-12-03
+forge,1.20.1,lightspeed,LightSpeedRe,client,user,2.0.15+ only,user list 2026-12-03
+forge,1.20.1,spark,spark,both,tool,profiling; remove from client deliveries,skill
+fabric,1.20.1,sodium,Sodium,client,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.20.1,lithium,Lithium,server,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.20.1,ferritecore,FerriteCore,both,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.20.1,modernfix,ModernFix,both,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.20.1,immediatelyfast,ImmediatelyFast,client,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.20.1,entityculling,Entity Culling,client,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.20.1,moreculling,More Culling,client,core,leaves Check Surrounding,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.20.1,obe,Optimized Block Entities,client,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.20.1,nvidium,Nvidium,client,optional,NVIDIA GTX16xx/RTX20xx+; no shaders,PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,sodium,Sodium,client,core,"official NeoForge build (0.8 backport breaks some addons); newest is 0.8.14-beta.3 (beta, 2026-11-28), the plan's 0.8.13 is stale",PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,lithium,Lithium,server,core,official NeoForge build,PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,c2me,C2ME,both,core,"globalExecutorParallelism = threads; NeoForge uses the separate project c2me-neoforge (alpha 0.4.0-alpha.0.124, 2026-10-27); the Modpack-Dev wiki marks it prone to issues with worldgen/threading mods",PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,scalablelux,ScalableLux,server,core,enable parallel light updates,PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,ferritecore,FerriteCore,both,core,,PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,modernfix,ModernFix,both,core,,PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,immediatelyfast,ImmediatelyFast,client,core,,PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,entityculling,Entity Culling,client,core,,PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,moreculling,More Culling,client,core,,PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,obe,Optimized Block Entities,client,core,,PTFE MC-Optimization-Guide (2026-12)
+neoforge,1.21.1,alltheleaks,AllTheLeaks,both,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,sodium,Sodium,client,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,lithium,Lithium,server,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,c2me,C2ME,both,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,scalablelux,ScalableLux,server,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,ferritecore,FerriteCore,both,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,modernfix,ModernFix,both,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,immediatelyfast,ImmediatelyFast,client,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,entityculling,Entity Culling,client,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,moreculling,More Culling,client,core,,PTFE MC-Optimization-Guide (2026-12)
+fabric,1.21.1,obe,Optimized Block Entities,client,core,,PTFE MC-Optimization-Guide (2026-12)
+forge,1.20.1,alternate-current,Alternate Current,server,situational,"redstone dust update order; server required, client unsupported (Modrinth); not measured by us","Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+forge,1.20.1,zfastnoise,Fast Noise,server,situational,worldgen noise speed-up; Modrinth slug zfastnoise; not measured by us,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+forge,1.20.1,fastfurnace,FastFurnace,both,situational,furnace recipe lookup cache; not measured by us,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+forge,1.20.1,fastsuite,FastSuite,both,situational,crafting recipe cache; not measured by us,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+forge,1.20.1,terrablenderfix,TerraBlenderFix,server,situational,marked ** (prone to issues) in the wiki: can break surface-rule injection with some biome mods; server required,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+forge,1.20.1,flerovium,Flerovium,client,situational,listed by the wiki; client required; effect not measured by us,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+neoforge,1.21.1,alternate-current,Alternate Current,server,situational,"redstone dust update order; server required, client unsupported (Modrinth); not measured by us","Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+neoforge,1.21.1,zfastnoise,Fast Noise,server,situational,worldgen noise speed-up; Modrinth slug zfastnoise; not measured by us,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+neoforge,1.21.1,fastfurnace,FastFurnace,both,situational,furnace recipe lookup cache; not measured by us,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+neoforge,1.21.1,fastsuite,FastSuite,both,situational,crafting recipe cache; not measured by us,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+neoforge,1.21.1,terrablenderfix,TerraBlenderFix,server,situational,marked ** (prone to issues) in the wiki: can break surface-rule injection with some biome mods; server required,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+neoforge,1.21.1,flerovium,Flerovium,client,situational,listed by the wiki; client required; effect not measured by us,"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"
+forge,1.20.1,ftb-quests-freeze-fix,FTB Quests Freeze Fix,client,situational,only for packs with FTB Quests; build for Forge 1.20.1 only (no NeoForge 1.21.1 build),"Modpack-Dev wiki scripts/useful_mods.json (MIT, read 2026-12-07); build checked on Modrinth"

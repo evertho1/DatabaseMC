@@ -1,0 +1,1 @@
+InvalidInjectionException: Critical injection failure: Callback method onTick()V in examplemod.mixins.json:LevelMixin failed injection check, (0/1) succeeded.

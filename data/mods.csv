@@ -1,0 +1,363 @@
+mod_id,name,version,mc_version,loader,file,side,side_source,side_note,blockstates,item_models,textures,jar_kb,jar_in_jar,required_deps,weight_score,in_pack_kitchensink
+chipped,Chipped,3.0.7,1.20.1,forge,chipped-forge-1.20.1-3.0.7.jar,both,modrinth,client=required server=required,6981,6987,12300,14707.3,0,resourcefullib;athena,13968,active
+decocraft,Decocraft,3.0.4-1.20.1,1.20.1,forge,decocraft-3.0.4-1.20.1-slim.jar,both,modrinth,client=required server=required,3987,3989,6304,92109.3,0,,7976,disabled-lot1
+wallpapercraft,WallpaperCraft - Repainted,1.0.0,1.20.1,forge,Wallpapercraft-1.20.1-1.1.0.jar,both,jar-content,"not on Modrinth; registers content (9647 blocks/items, 2608 data files)",2417,2464,2350,6325.7,0,,4881,disabled-lot2
+bibliocraft,BiblioCraft Legacy (Expanded),1.20.1-1.3.1,1.20.1,forge,bibliocraft-1.20.1-1.3.1.jar,both,jar-content,"not on Modrinth; registers content (5015 blocks/items, 5401 data files)",947,1462,118,6098.7,0,,2409,active
+allthecompressed,AllTheCompressed,3.0.2,1.20.1,forge,allthecompressed-1.20.1-3.0.2.jar,both,jar-content,"not on Modrinth; registers content (2954 blocks/items, 5378 data files)",981,981,10,3270.1,0,,1962,disabled-lot2
+quark,Quark,4.0-462,1.20.1,forge,Quark-4.0-462.jar,both,modrinth,client=required server=required,809,1000,972,14585.2,0,zeta,1809,active
+botania,Botania,1.20.1-456-FORGE,1.20.1,forge,Botania-1.20.1-456-FORGE.jar,both,modrinth,client=required server=required,678,895,1070,11939.9,0,patchouli;curios,1573,active
+spartanweaponry,Spartan Weaponry,3.2.1,1.20.1,forge,SpartanWeaponry-1.20.1-forge-3.2.1-all.jar,both,modrinth,client=required server=required,20,1475,722,2767.6,1,,1495,active
+create,Create,6.0.8,1.20.1,forge,create-1.20.1-6.0.8.jar,both,modrinth,"servidor obrigatorio, cliente opcional",643,775,1289,18721.6,4,flywheel;ponder,1418,active
+twilightforest,The Twilight Forest,4.3.2508,1.20.1,forge,twilightforest-1.20.1-4.3.2508-universal.jar,both,jar-content,"not on Modrinth; registers content (3622 blocks/items, 1960 data files)",453,887,905,22785.2,0,,1340,active
+securitycraft,SecurityCraft,1.10.2.1,1.20.1,forge,[1.20.1] SecurityCraft v1.10.2.1.jar,both,modrinth,client=required server=required,632,665,318,4878.8,0,,1297,active
+chisel,Chisel Reborn,2.0.0+mc1.20.1,1.20.1,forge,chisel-forge-2.0.0+mc1.20.1.jar,both,modrinth,client=required server=required,0,1294,5054,8072.1,0,architectury;cryonicconfig,1294,active
+tconstruct,Tinkers' Construct,3.12.1.231,1.20.1,forge,TConstruct-1.20.1-3.12.1.231.jar,both,modrinth,client=required server=required,435,852,13563,23310.8,0,mantle,1287,active
+mcwroofs,Macaw's Roofs,2.3.2,1.20.1,forge,mcw-roofs-2.3.2-mc1.20.1forge.jar,both,modrinth,client=required server=required,605,607,32,1820.3,0,,1212,active
+alexscaves,Alex's Caves,2.0.2,1.20.1,forge,alexscaves-2.0.2.jar,both,modrinth,client=required server=required,354,573,1263,73116.9,0,citadel,927,active
+refurbished_furniture,MrCrayfish's Furniture Mod: Refurbished,1.0.20,1.20.1,forge,refurbished_furniture-forge-1.20.1-1.0.20.jar,both,jar-content,"not on Modrinth; registers content (3548 blocks/items, 1939 data files)",449,475,540,6532.8,0,framework,924,active
+cfm,MrCrayfish's Furniture Mod (Legacy),7.0.0-pre36,1.20.1,forge,cfm-forge-1.20.1-7.0.0-pre36.jar,both,jar-content,"not on Modrinth; registers content (2600 blocks/items, 1510 data files)",453,456,11,2552.1,0,,909,active
+mysticalagriculture,Mystical Agriculture,7.0.24,1.20.1,forge,MysticalAgriculture-1.20.1-7.0.24.jar,both,modrinth,client=required server=required,215,667,786,2317.2,0,cucumber,882,active
+expanded_combat,Expanded Combat,3.2.7,1.20.1,forge,expanded_combat-1.20.1-3.2.7-all.jar,both,modrinth,client=required server=required,1,840,346,5101.3,1,curios;cloth_config,841,active
+immersiveengineering,Immersive Engineering,1.20.1-10.2.0-183,1.20.1,forge,ImmersiveEngineering-1.20.1-10.2.0-183.jar,both,modrinth,client=required server=required,295,536,918,11845.1,0,,831,active
+ad_astra,Ad Astra,1.15.21,1.20.1,forge,ad_astra-forge-1.20.1-1.15.21.jar,both,modrinth,client=required server=required,333,413,556,7332.8,0,resourcefullib;resourcefulconfig;botarium,746,active
+aether,The Aether,1.20.1-1.5.2-neoforge,1.20.1,forge,aether-1.20.1-1.5.2-neoforge.jar,both,jar-content,"not on Modrinth; registers content (1318 blocks/items, 1299 data files)",131,609,506,38814.8,4,curios,740,active
+bloodmagic,Blood Magic,3.3.8-50,1.20.1,forge,BloodMagic-1.18-1.20.1-3.3.8-50.jar,both,modrinth,client=required server=required,220,520,751,14726,1,patchouli,740,active
+cobblemon,Cobblemon,1.5.2+1.20.1,1.20.1,forge,Cobblemon-forge-1.5.2+1.20.1.jar,both,modrinth,client=required server=required,169,552,3350,101665.1,0,,721,active
+biomesoplenty,Biomes O' Plenty,18.0.0.592,1.20.1,forge,BiomesOPlenty-1.20.1-18.0.0.592.jar,both,modrinth,client=required server=required,345,350,423,21289.5,0,terrablender,695,disabled-lot1
+iceandfire,Ice and Fire,2.1.13-1.20.1,1.20.1,forge,iceandfire-2.1.13-1.20.1-beta-5.jar,both,modrinth,client=required server=required,126,567,1344,21341.9,0,citadel,693,active
+mcwwindows,Macaw's Windows,2.4.2,1.20.1,forge,mcw-mcwwindows-2.4.2-mc1.20.1forge.jar,both,modrinth,client=required server=required,328,326,164,1289.7,0,,654,active
+refinedstorage,Refined Storage,1.12.4,1.20.1,forge,refinedstorage-1.12.4.jar,both,jar-content,"not on Modrinth; registers content (1427 blocks/items, 1031 data files)",280,339,528,3222.8,0,,619,active
+ars_nouveau,Ars Nouveau,4.12.7,1.20.1,forge,ars_nouveau-1.20.1-4.12.7-all.jar,both,modrinth,client=required server=required,187,426,699,12138.9,2,curios;geckolib,613,active
+mekanism,Mekanism,10.4.16,1.20.1,forge,Mekanism-1.20.1-10.4.16.80.jar,both,modrinth,client=required server=required,200,397,833,12264.1,0,,597,active
+croptopia,Croptopia,,1.20.1,forge,Croptopia-1.20.1-FORGE-4.0.1.jar,both,jar-content,"not on Modrinth; registers content (1669 blocks/items, 1787 data files)",117,447,731,2105.3,0,epherolib,564,active
+supplementaries,Supplementaries,1.20-3.1.45,1.20.1,forge,supplementaries-1.20-3.1.45-forge.jar,both,modrinth,client=required server=required,234,287,1108,13366.6,0,moonlight,521,active
+silentgear,Silent Gear,3.6.7,1.20.1,forge,silent-gear-1.20.1-3.6.7.jar,both,modrinth,client=required server=required,60,453,893,2683.1,0,silentlib,513,active
+rats,Rats,1.20.1-8.1.3,1.20.1,forge,Rats-1.20.1-8.1.3.jar,both,modrinth,client=required server=required,89,411,548,8239.9,0,citadel,500,active
+vampirism,Vampirism,1.10.17,1.20.1,forge,Vampirism-1.20.1-1.10.17.jar,both,modrinth,client=required server=required,188,296,604,12115.6,0,teamlapenlib,484,active
+cyclic,Cyclic,1.13.7,1.20.1,forge,Cyclic-1.20.1-1.13.7.jar,both,modrinth,client=required server=required,148,335,731,4175.2,0,flib,483,active
+ae2,Applied Energistics 2,15.4.12,1.20.1,forge,appliedenergistics2-forge-15.4.12.jar,both,modrinth,client=required server=required,103,379,626,8302,0,guideme,482,active
+simplyswords,Simply Swords,1.70.2-1.20.1,1.20.1,forge,simplyswords-forge-neoforge-1.70.2-1.20.1.jar,both,modrinth,client=required server=required,1,472,667,15396.3,0,architectury;fzzy_config;simplytooltips,473,active
+mcwstairs,Macaw's Stairs,1.0.2,1.20.1,forge,mcw-mcwstairs-1.0.2-mc1.20.1forge.jar,both,modrinth,client=required server=required,224,224,0,541.1,0,,448,active
+framedblocks,FramedBlocks,9.4.3,1.20.1,forge,FramedBlocks-9.4.3.jar,both,modrinth,client=required server=required,206,200,50,4151.7,2,,406,active
+alltheores,ATO - All the Ores,2.2.4,1.20.1,forge,alltheores-1.20.1-47.1.3-2.2.4.jar,both,jar-content,"not on Modrinth; registers content (800 blocks/items, 1375 data files)",97,294,312,1048.7,0,,391,active
+mcwtrpdoors,Macaw's Trapdoors,1.1.5,1.20.1,forge,mcw-trapdoors-1.1.5-mc1.20.1forge.jar,both,modrinth,client=required server=required,179,191,169,590.3,0,,370,active
+mcwfences,Macaw's Fences and Walls,1.2.1,1.20.1,forge,mcw-mcwfences-1.2.1-mc1.20.1forge.jar,both,modrinth,client=required server=required,180,180,59,692,0,,360,active
+forcecraft,ForceCraft,4.2.5,1.20.1,forge,forcecraft-1.20.1-4.2.5.jar,both,jar-content,"not on Modrinth; registers content (755 blocks/items, 967 data files)",113,246,235,2116.1,0,,359,active
+storagedrawers,Storage Drawers,12.15.1,1.20.1,forge,StorageDrawers-forge-1.20.1-12.15.1.jar,both,jar-content,"not on Modrinth; registers content (866 blocks/items, 226 data files)",149,181,287,1177.2,0,,330,active
+farmersdelight,Farmer's Delight,1.20.1-1.3.4,1.20.1,forge,FarmersDelight-1.20.1-1.3.4.jar,both,modrinth,client=required server=required,132,187,425,3233.4,1,,319,active
+mekanismtools,Mekanism Tools,10.4.16,1.20.1,forge,MekanismTools-1.20.1-10.4.16.80.jar,both,modrinth,client=required server=required,0,318,85,505.9,0,mekanism,318,active
+occultism,Occultism,1.158.0,1.20.1,forge,occultism-1.20.1-1.158.0.jar,both,modrinth,client=required server=required,45,265,269,3868.1,0,modonomicon;curios;geckolib;smartbrainlib,310,active
+chicken_roost,Roost Ultimate [NEOFORGE/FORGE],4.1.1,1.20.1,forge,roostultimate-curse-4.1.1.jar,both,jar-content,"not on Modrinth; registers content (723 blocks/items, 933 data files)",26,278,509,1888.2,0,geckolib;crlib,304,active
+industrialforegoing,Industrial Foregoing,3.5.22,1.20.1,forge,industrial-foregoing-1.20.1-3.5.22.jar,both,modrinth,client=required server=required,77,221,370,4513.7,0,titanium,298,active
+allthemodium,Allthemodium,2.5.8,1.20.1,forge,allthemodium-1.20.1-47.1.25-2.5.8.jar,both,jar-content,"not on Modrinth; registers content (714 blocks/items, 877 data files)",105,186,232,1816.3,0,alltheores;geckolib,291,active
+mcwbridges,Macaw's Bridges,3.1.2,1.20.1,forge,mcw-bridges-3.1.2-mc1.20.1forge.jar,both,modrinth,client=required server=required,145,146,10,677.3,0,,291,active
+mca,MCA Reborn,7.6.26+1.20.1,1.20.1,forge,minecraft-comes-alive-7.6.26+1.20.1-universal.jar,both,modrinth,client=required server=required,16,267,165,12752.5,0,architectury,283,active
+mcwlights,Macaw's Lights and Lamps,1.1.5,1.20.1,forge,mcw-lights-1.1.5-mc1.20.1forge.jar,both,modrinth,client=required server=required,140,140,66,534.9,0,,280,active
+extrautilitiesreborn,Extra Utilities Reborn,1.0.1,1.20.1,forge,extrautilitiesreborn-1.0.1-forge-1.20.1.jar,both,jar-content,"not on Modrinth; registers content (623 blocks/items, 425 data files)",122,157,238,2174.8,1,,279,active
+projecte,ProjectE,1.0.1,1.20.1,forge,ProjectE-1.20.1-PE1.0.1.jar,both,jar-content,"not on Modrinth; registers content (441 blocks/items, 447 data files)",22,250,171,2204.4,0,,272,active
+draconicevolution,Draconic Evolution,3.1.2.621,1.20.1,forge,Draconic-Evolution-1.20.1-3.1.2.621-universal.jar,both,modrinth,client=required server=required,51,182,385,5795.3,0,codechickenlib;brandonscore,233,active
+enigmaticlegacy,Enigmatic Legacy,2.30.1,1.20.1,forge,EnigmaticLegacy-2.30.1.jar,both,modrinth,client=required server=required,11,208,289,7106.3,0,curios;patchouli;caelus,219,active
+sophisticatedstorage,Sophisticated Storage,1.5.23.2248,1.20.1,forge,sophisticatedstorage-1.20.1-1.5.23.2248.jar,both,jar-content,"not on Modrinth; registers content (751 blocks/items, 798 data files)",65,152,353,2057.1,0,sophisticatedcore,217,active
+butchersdelight,Butcher's Delight,1.20.12.1.0,1.20.1,forge,Butchersdelight beta 1.20.1 2.1.0.jar,both,modrinth,client=required server=required,89,124,225,3850.5,0,,213,active
+witcher_rpg,Witcher (RPG Series Plus),3.1.5,1.20.1,forge,witcher-class-mod-forge-3.1.5+1.20.1.jar,both,modrinth,client=required server=required,13,198,300,1642.3,0,spell_engine;spell_power;armor_model_api;more_rpg_classes,211,active
+advancednetherite,Advanced Netherite,2.1.3,1.20.1,forge,advancednetherite-forge-2.1.3-1.20.1.jar,both,modrinth,client=required server=required,4,204,53,510.2,0,,208,active
+ecologics,Ecologics,2.2.7,1.20.1,forge,ecologics-forge-1.20.1-2.2.7.jar,both,modrinth,client=required server=required,94,104,149,1821.7,0,,198,disabled-lot1
+botanypots,Botany Pots,13.0.43,1.20.1,forge,BotanyPots-Forge-1.20.1-13.0.43.jar,both,modrinth,client=required server=required,98,98,3,1025.6,0,bookshelf,196,active
+mahoutsukai,Mahou Tsukai,1.20.1-v1.34.81,1.20.1,forge,mahoutsukai-1.20.1-v1.34.81.jar,both,jar-content,"not on Modrinth; registers content (330 blocks/items, 74 data files)",62,119,153,4338.7,0,,181,active
+eatinganimation,Eating Animations,5.1.0,1.20.1,forge,eatinganimation-1.20.1-5.1.0.jar,client,modrinth,server_side=unsupported,0,161,120,287.9,0,gml,161,active
+cyber_ware_port,Cyberware: Reforged,1.20.1-1.7.1,1.20.1,forge,cyber_ware_port-1.20.1-1.7.1.jar,both,jar-content,"not on Modrinth; registers content (334 blocks/items, 137 data files)",13,140,187,906,0,,153,active
+avaritia,Re:Avaritia,1.4.4,1.20.1,forge,Re-Avaritia-forge-1.20.1-1.4.4-release.jar,both,modrinth,client=required server=required,32,121,260,4277.4,1,,153,active
+inventorypets,Inventory Pets,2.2.9,1.20.1,forge,inventorypets-1.20.1-2.2.9.jar,both,jar-content,"not on Modrinth; registers content (294 blocks/items, 284 data files)",9,143,143,7715.6,0,,152,active
+naturalist,Naturalist,5.0pre2,1.20.1,forge,naturalist-5.0pre2+forge-1.20.1.jar,both,modrinth,client=required server=required,32,119,191,3704.9,0,geckolib,151,active
+reliquary,Reliquary Reincarnations,2.0.69.1603,1.20.1,forge,reliquary-1.20.1-2.0.69.1603.jar,both,jar-content,"not on Modrinth; registers content (357 blocks/items, 395 data files)",7,137,163,2197.2,0,,144,active
+apotheosis,Apotheosis,7.4.8,1.20.1,forge,Apotheosis-1.20.1-7.4.8.jar,both,modrinth,client=required server=required,37,104,263,2738.3,0,placebo;attributeslib,141,active
+megamons,Ascension Megamons (Cobblemon),1.5.0+1.20.1-forge+fabric-75b66fa,1.20.1,forge,MegamonsForge-1.2.1.jar,both,modrinth,client=required server=required,41,99,303,2656.6,0,,140,active
+trials,Trials Chambers [Backport],2.3.4,1.20.1,forge,Trials-Final.jar,both,jar-content,"not on Modrinth; registers content (368 blocks/items, 288 data files)",59,77,150,8142.3,0,,136,disabled-lot1
+bards_rpg,Bard (RPG Series Plus),3.0.2,1.20.1,forge,bards_rpg-forge-3.0.2+1.20.1.jar,both,modrinth,client=required server=required,1,128,165,13800,0,armor_model_api;spell_engine;structure_pool_api;ranged_weapon_api;more_rpg_classes,129,active
+archers,Archers (RPG Series),3.1.4,1.20.1,forge,archers-forge-3.1.4+1.20.1.jar,both,modrinth,client=required server=required,1,122,137,969.8,0,armor_model_api;spell_engine;ranged_weapon_api;structure_pool_api,123,active
+relics,Relics,0.8.0.13,1.20.1,forge,relics-1.20.1-0.8.0.13.jar,both,modrinth,client=required server=required,1,119,232,1485.4,0,curios;octolib,120,active
+spartanshields,Spartan Shields,3.1.1,1.20.1,forge,SpartanShields-1.20.1-forge-3.1.1.jar,both,modrinth,client=required server=required,0,104,108,528,0,,104,active
+megacells,MEGA Cells,2.4.6-1.20.1,1.20.1,forge,megacells-forge-2.4.6-1.20.1.jar,both,modrinth,client=required server=required,13,89,121,378.1,0,ae2;cloth_config,102,active
+cookingforblockheads,Cooking for Blockheads,16.0.16,1.20.1,forge,cookingforblockheads-forge-1.20.1-16.0.16.jar,both,jar-content,"not on Modrinth; registers content (380 blocks/items, 117 data files)",48,52,165,818.9,0,balm,100,active
+arsenal,Arsenal (RPG Series),1.5.1,1.20.1,forge,arsenal-forge-1.5.1+1.20.1.jar,both,modrinth,client=required server=required,0,98,133,1194.4,0,spell_engine;ranged_weapon_api;shield_api,98,active
+mythicbotany,MythicBotany,1.20.1-4.0.4,1.20.1,forge,MythicBotany-1.20.1-4.0.4.jar,both,modrinth,client=required server=required,28,65,67,2181.1,0,libx;botania;patchouli;curios,93,active
+copycats,Create: Copycats+,3.0.10+mc.1.20.1-forge,1.20.1,forge,copycats-3.0.10+mc.1.20.1-forge.jar,both,modrinth,client=required server=required,46,45,9,1956.8,0,create,91,active
+paladins,Paladins & Priests (RPG Series),3.1.3,1.20.1,forge,paladins-forge-3.1.3+1.20.1.jar,both,modrinth,client=required server=required,1,90,115,3046.6,0,armor_model_api;spell_engine;shield_api;structure_pool_api,91,active
+sophisticatedbackpacks,Sophisticated Backpacks,3.26.22.2264,1.20.1,forge,sophisticatedbackpacks-1.20.1-3.26.22.2264.jar,both,jar-content,"not on Modrinth; registers content (192 blocks/items, 198 data files)",6,78,90,1211.3,0,sophisticatedcore,84,active
+chiselsandbits,Chisels & Bits - For Forge,20.1.20,1.20.1,forge,chisels-and-bits-forge-20.1.20.jar,both,jar-content,"not on Modrinth; registers content (117 blocks/items, 387 data files)",25,53,90,2055.4,5,scena,78,active
+elemental_wizards_rpg,Elemental Wizards (RPG Series Plus),3.1.1,1.20.1,forge,elemental_wizards_rpg-forge-3.1.1+1.20.1.jar,both,modrinth,client=required server=required,0,75,145,1350.3,0,armor_model_api;spell_engine;more_rpg_classes;wizards,75,active
+potionsmaster,Potions Master,0.6.0,1.20.1,forge,potionsmaster-1.20.1-47.1.70-0.6.0.jar,both,jar-content,"not on Modrinth; registers content (151 blocks/items, 76 data files)",2,72,112,287.9,0,,74,active
+toughasnails,Tough As Nails,9.2.0.171,1.20.1,forge,ToughAsNails-forge-1.20.1-9.2.0.171.jar,both,jar-content,"not on Modrinth; registers content (177 blocks/items, 165 data files)",4,70,121,448.7,0,glitchcore,74,active
+armory_rpgs,Armory (RPG Series),1.5.3,1.20.1,forge,armory-forge-1.5.3+1.20.1.jar,both,modrinth,client=required server=required,0,73,118,619.3,0,spell_engine;armor_model_api,73,active
+morevanillaarmor,MoreVanillaArmor,1.20.1-5.1.2,1.20.1,forge,MoreVanillaArmor-1.20.1-5.1.2.jar,both,modrinth,client=required server=required,1,68,107,227.8,0,,69,active
+mob_grinding_utils,Mob Grinding Utils,1.20.1-1.1.0,1.20.1,forge,mob_grinding_utils-1.20.1-1.1.0.jar,both,jar-content,"not on Modrinth; registers content (167 blocks/items, 82 data files)",21,46,91,1325.4,0,,67,active
+comforts,Comforts,6.4.0+1.20.1,1.20.1,forge,comforts-forge-6.4.0+1.20.1.jar,both,modrinth,client=required server=required,33,33,67,373.1,1,,66,active
+rogues,Rogues & Warriors (RPG Series),3.1.3,1.20.1,forge,rogues-forge-3.1.3+1.20.1.jar,both,modrinth,client=required server=required,1,65,98,1720.4,0,armor_model_api;spell_engine;structure_pool_api,66,active
+rftoolsbuilder,RFTools Builder,1.20-6.0.13,1.20.1,forge,rftoolsbuilder-1.20-6.0.13.jar,both,modrinth,client=required server=required,26,38,68,986.6,0,mcjtylib;rftoolsbase,64,active
+jewelry,Jewelry (RPG Series),2.4.0,1.20.1,forge,jewelry-forge-2.4.0+1.20.1.jar,both,modrinth,client=required server=required,3,59,70,496.8,0,spell_power;structure_pool_api,62,active
+mekanismgenerators,Mekanism Generators,10.4.16,1.20.1,forge,MekanismGenerators-1.20.1-10.4.16.80.jar,both,modrinth,client=required server=required,29,33,59,1029.9,0,mekanism,62,active
+waystones,Waystones,14.1.21,1.20.1,forge,waystones-forge-1.20.1-14.1.21.jar,both,modrinth,client=required server=required,25,33,25,524.2,0,balm,58,active
+enderstorage,Ender Storage,2.11.0.188,1.20.1,forge,EnderStorage-1.20.1-2.11.0.188-universal.jar,both,modrinth,client=required server=required,2,55,57,240.3,0,codechickenlib,57,active
+ironfurnaces,Iron Furnaces,4.1.8,1.20.1,forge,ironfurnaces-1.20.1-4.1.8.jar,both,modrinth,client=required server=required,14,43,168,598.6,0,,57,active
+wizards,Wizards (RPG Series),3.1.3,1.20.1,forge,wizards-forge-3.1.3+1.20.1.jar,both,modrinth,client=required server=required,0,56,135,4419.4,0,armor_model_api;spell_engine;structure_pool_api,56,active
+forcemaster_rpg,Forcemaster (RPG Series Plus),3.1.2,1.20.1,forge,forcemaster_rpg-forge-3.1.2+1.20.1.jar,both,modrinth,client=required server=required,0,51,89,634.6,0,armor_model_api;spell_engine;spell_power;more_rpg_classes,51,active
+artifacts,Artifacts,9.5.20,1.20.1,forge,artifacts-forge-9.5.20.jar,both,modrinth,client=required server=required,0,50,100,831,0,curios;expandability;cloth_config;architectury,50,active
+relics_rpgs,Relics (RPG Series),1.4.0,1.20.1,forge,relics-forge-1.4.0+1.20.1.jar,both,modrinth,client=required server=required,0,48,124,2136.3,0,spell_engine,48,active
+secretroomsmod,SecretRooms-Unofficial,20260510,1.20.1,forge,SecretRooms-1.20.1-Unofficial-20260510.jar,both,modrinth,client=required server=required,22,24,32,412.5,0,,46,disabled-lot1
+xnet,XNet,1.20-6.1.9,1.20.1,forge,xnet-1.20-6.1.9.jar,both,modrinth,client=required server=required,17,26,62,571.7,0,mcjtylib;rftoolsbase,43,active
+archers_expansion,Archers Expansion (RPG Series Plus),3.0.0,1.20.1,forge,archers_expansion-forge-3.0.0+1.20.1.jar,both,modrinth,client=required server=required,0,42,91,976.9,0,armor_model_api;spell_engine;ranged_weapon_api;more_rpg_classes,42,active
+ghosts,Ghost,1.4.0,1.20.1,forge,ghosts-forge-1.20.1-1.4.0.jar,both,modrinth,client=required server=required,20,22,62,704.2,0,,42,active
+amendments,Amendments,1.20-2.2.6,1.20.1,forge,amendments-1.20-2.2.6.jar,both,modrinth,client=required server=required,39,2,168,1284.7,0,moonlight,41,active
+additional_rpg_jewelry,Additional Jewelry (RPG Series Plus),2.3.1,1.20.1,forge,additional_rpg_jewelry-forge-2.3.1+1.20.1.jar,both,modrinth,client=required server=required,0,40,40,236.5,0,spell_engine;more_rpg_classes;jewelry,40,active
+storagenetwork,Simple Storage Network,1.13.2,1.20.1,forge,SimpleStorageNetwork-1.20.1-1.13.2.jar,both,modrinth,client=required server=required,13,26,42,497.8,0,flib,39,active
+tacz,[TaCZ] Timeless and Classics Zero,1.2.0-hotfix,1.20.1,forge,tacz-forge-1.20.1-1.2.0-hotfix.jar,both,modrinth,client=required server=required,12,27,110,67129.1,6,,39,active
+berserker_rpg,Berserker (RPG Series Plus),3.1.3,1.20.1,forge,berserker_rpg-forge-3.1.3+1.20.1.jar,both,modrinth,client=required server=required,0,35,57,573.4,0,armor_model_api;spell_engine;spell_power;more_rpg_classes,35,active
+ironchest,Iron Chests,1.20.1-14.4.4,1.20.1,forge,ironchest-1.20.1-14.4.4.jar,both,modrinth,client=required server=required,14,21,36,304,0,,35,active
+toms_storage,Tom's Simple Storage Mod,1.7.1,1.20.1,forge,toms_storage-1.20-1.7.1.jar,both,modrinth,client=required server=required,14,20,29,508,0,,34,active
+automobility,Automobility,0.4.2+1.20.1-forge,1.20.1,forge,automobility-0.4.2+1.20.1-forge.jar,both,modrinth,client=required server=required,13,20,115,1029.4,0,,33,active
+elevatorid,ElevatorMod,1.20.1-1.9.2-forge,1.20.1,forge,elevatorid-1.20.1-1.9.2-forge.jar,both,modrinth,client=required server=required,16,16,18,183.5,0,,32,active
+explorerscompass,Explorer's Compass,1.20.1-1.4.0-forge,1.20.1,forge,ExplorersCompass-1.20.1-1.4.0-forge.jar,both,modrinth,client=required server=required,0,32,38,170.3,0,,32,active
+mutantmonsters,Mutant Monsters,8.0.8,1.20.1,forge,MutantMonsters-v8.0.8-1.20.1-Forge.jar,both,modrinth,client=required server=required,2,30,44,1303.7,0,puzzleslib,32,active
+naturescompass,Nature's Compass,1.20.1-1.12.0-forge,1.20.1,forge,NaturesCompass-1.20.1-1.12.0-forge.jar,both,modrinth,client=required server=required,0,32,38,222.2,0,,32,active
+tcintegrations,Tinkers' Integrations and Tweaks,2.0.26.0,1.20.1,forge,TCIntegrations-1.20.1-2.0.26.0.jar,both,modrinth,client=required server=required,14,16,2783,2059.6,0,tconstruct,30,active
+critterarmory,Critter Armory,1.20.1-0.6.5-forge,1.20.1,forge,critterarmory-1.20.1-0.6.5-forge.jar,both,modrinth,client=required server=required,0,27,49,231.1,1,,27,active
+immersive_aircraft,Immersive Aircraft,1.5.0+1.20.1,1.20.1,forge,immersive_aircraft-1.5.0+1.20.1-forge.jar,both,modrinth,client=required server=required,0,27,49,2383.8,0,,27,active
+libraryferret,Library Ferret,4.0.0,1.20.1,forge,libraryferret-forge-1.20.1-4.0.0.jar,both,modrinth,client=required server=required,10,15,6,238.7,0,,25,disabled-lot1
+hole_filler_mod,Hole Filler Mod,1.2.8,1.20.1,forge,hole_filler_mod-1.2.8_mc-1.20.1_forge.jar,both,modrinth,client=required server=required,8,16,14,195.1,0,,24,disabled-lot1
+rftoolsbase,RFTools Base,1.20-5.0.8,1.20.1,forge,rftoolsbase-1.20-5.0.8.jar,both,modrinth,client=required server=required,7,17,29,408.9,0,mcjtylib,24,active
+shelfbackport,Shelf Backport,1.0.0,1.20.1,forge,shelfbackport-1.0.0.jar,both,jar-content,"not on Modrinth; registers content (49 blocks/items, 30 data files)",12,12,12,39.8,0,,24,active
+solarflux,Solar Flux Reborn,20.1.11,1.20.1,forge,SolarFluxReborn-1.20.1-20.1.11.jar,both,modrinth,client=required server=required,0,24,70,279.6,0,hammerlib,24,active
+good_ol_currency_reforged,Good Ol' Currency Reforged,1.0.0,1.20.1,forge,Good O'l Currency Reforged 1.20.1.jar,both,jar-content,"not on Modrinth; registers content (46 blocks/items, 19 data files)",2,21,23,109.1,0,,23,active
+more_relics,More Relics (RPG Series Plus),1.3.1,1.20.1,forge,more_relics-forge-1.3.1+1.20.1.jar,both,modrinth,client=required server=required,0,23,52,537.3,0,spell_engine;relics_rpgs;more_rpg_classes,23,active
+sereneseasons,Serene Seasons,9.1.0.3,1.20.1,forge,SereneSeasons-forge-1.20.1-9.1.0.3.jar,both,jar-content,"not on Modrinth; registers content (52 blocks/items, 30 data files)",1,22,25,157.1,0,glitchcore,23,active
+geckolib,Geckolib,4.8.5,1.20.1,forge,geckolib-forge-1.20.1-4.8.5.jar,both,jar-content,"Modrinth label misleading (client_only_server_optional): ars_nouveau, occultism, naturalist, allthemodium require it on the server (mods.toml, 2026-12-08)",2,20,30,1020.4,1,,22,active
+walkietalkie,Walkie-Talkie,1.3.0,1.20.1,forge,walkietalkie-forge-1.20.1-1.3.0.jar,both,modrinth,client=required server=required,1,20,7,165.5,0,voicechat;architectury,21,active
+compactmachines,Compact Machines,6.0.3,1.20.1,forge,compactmachines-forge-6.0.3.jar,both,jar-content,"not on Modrinth; registers content (58 blocks/items, 40 data files)",9,11,38,662.7,5,,20,active
+dried_ghast,Happy Ghast [FORGE/FABRIC],1.0.0,1.20.1,forge,happy_ghast-3.0.0-forge-1.20.1.jar,both,modrinth,client=required server=required,1,19,36,140.4,0,,20,active
+paraglider,Paragliders,20.1.3,1.20.1,forge,Paraglider-forge-20.1.3.jar,both,modrinth,client=required server=required,5,14,53,575.2,0,,19,active
+fluxnetworks,Flux Networks,7.2.1.15,1.20.1,forge,FluxNetworks-1.20.1-7.2.1.15.jar,both,jar-content,"not on Modrinth; registers content (64 blocks/items, 30 data files)",7,11,41,503.5,0,,18,active
+pipez,Pipez,1.20.1-1.2.26,1.20.1,forge,pipez-forge-1.20.1-1.2.26.jar,both,jar-content,"not on Modrinth; registers content (48 blocks/items, 35 data files)",5,12,15,421.5,0,,17,active
+cushionbackport,Cushion Backport,1.0.5,1.20.1,forge,cushionbackport-1.20.1-Forge-1.0.5.jar,both,modrinth,client=required server=required,0,16,32,152.5,0,,16,active
+easy_villagers,Easy Villagers,1.20.1-1.1.39,1.20.1,forge,easy-villagers-forge-1.20.1-1.1.39.jar,both,modrinth,client=required server=required,7,8,8,405,0,,15,active
+runes,Runes,1.3.2,1.20.1,forge,runes-forge-1.3.2+1.20.1.jar,both,modrinth,client=required server=required,1,13,14,347.6,0,,14,active
+more_rpg_classes,More RPG Library,2.7.3,1.20.1,forge,more_rpg_library-forge-2.7.3+1.20.1.jar,both,modrinth,client=required server=required,0,12,206,1960.8,0,spell_engine,12,active
+elytratrims,Elytra Trims,3.10.1,1.20.1,forge,elytratrims-forge-3.10.1+1.20.1.jar,both,modrinth,client=optional server=optional,0,11,20,1314.2,0,,11,active
+cobblefordays,CobbleForDays,1.8.0,1.20.1,forge,CobbleForDays-1.8.0.jar,both,modrinth,client=required server=required,5,5,0,42.3,0,,10,active
+constructionwand,Construction Wand,1.20.1-2.11,1.20.1,forge,constructionwand-1.20.1-2.11.jar,both,modrinth,client=required server=required,0,10,7,205.4,0,,10,active
+hammerlib,HammerLib,20.1.50,1.20.1,forge,HammerLib-1.20.1-20.1.50.jar,both,modrinth,client=required server=required,1,9,17,2388.1,0,,10,active
+effortlessbuilding,Effortless Building,3.11,1.20.1,forge,effortlessbuilding-1.20.1-3.11.jar,both,modrinth,client=required server=required,0,9,25,2271.6,2,flywheel;ponder,9,active
+patchouli,Patchouli,1.20.1-85-FORGE,1.20.1,forge,Patchouli-1.20.1-85-FORGE.jar,both,modrinth,client=required server=required,0,9,17,627.7,0,,9,active
+lucky,Lucky Block,1.20.1-13.0,1.20.1,forge,lucky-block-forge-1.20.1-13.0.jar,both,jar-content,"not on Modrinth; registers content (16 blocks/items, 6 data files)",1,7,7,1942.9,0,,8,active
+titanium,Titanium,3.8.37,1.20.1,forge,titanium-1.20.1-3.8.37.jar,both,modrinth,client=required server=required,7,1,67,607.5,0,,8,active
+torchmaster,TorchMaster,20.1.9,1.20.1,forge,torchmaster-20.1.9.jar,both,modrinth,client=required server=required,4,4,4,116.6,0,,8,active
+citadel,Citadel,2.6.3,1.20.1,forge,citadel-2.6.3-1.20.1.jar,both,modrinth,client=required server=required,1,5,14,3110.6,0,,6,active
+cofh_core,CoFH Core,11.0.2,1.20.1,forge,cofh_core-1.20.1-11.0.2.56.jar,both,modrinth,client=required server=required,5,1,218,1474.3,0,,6,active
+fastitemframes,Fast Item Frames,20.1.5,1.20.1,forge,FastItemFrames-v20.1.5-1.20.1-Forge.jar,both,modrinth,client=required server=required,2,4,6,97.4,0,puzzleslib,6,active
+summoningrituals,Summoning Rituals,1.20.1-2.0.9,1.20.1,forge,summoningrituals-forge-1.20.1-2.0.9.jar,both,modrinth,client=required server=required,2,4,3,204.3,0,,6,active
+takesapillage,It Takes a Pillage,1.0.3,1.20.1,forge,takesapillage-1.0.3-1.20.1.jar,both,modrinth,client=required server=required,0,6,9,3670.2,0,,6,active
+travelertoolbelt,Traveler Tool Belt,1.0.8,1.20.1,forge,travelertoolbelt-forge-1.20.1-1.0.8.jar,both,modrinth,client=required server=required,0,6,13,307.9,0,,6,active
+mace_port,Mace Combat Backport,3.0.4,1.20.1,forge,mace_port-3.0.4-1.20.1.jar,both,modrinth,client=required server=required,1,4,17,690.2,1,,5,active
+modonomicon,Modonomicon,1.79.3,1.20.1,forge,modonomicon-1.20.1-forge-1.79.3.jar,both,modrinth,client=required server=required,0,5,29,2187.2,3,,5,active
+spell_engine,Spell Engine,1.10.10+1.20.1,1.20.1,forge,spell_engine-forge-1.10.10+1.20.1.jar,both,modrinth,client=required server=required,1,4,606,5192.6,0,cloth_config;playeranimator;spell_power,5,active
+camera,Camera Mod,1.20.1-1.0.20,1.20.1,forge,camera-forge-1.20.1-1.0.20.jar,both,jar-content,"not on Modrinth; registers content (8 blocks/items, 9 data files)",0,4,14,292.7,0,,4,active
+enchantinginfuser,Enchanting Infuser,8.0.3,1.20.1,forge,EnchantingInfuser-v8.0.3-1.20.1-Forge.jar,both,jar-content,"not on Modrinth; registers content (13 blocks/items, 15 data files)",2,2,8,173.3,0,puzzleslib,4,active
+guardvillagers,Guard Villagers,1.20.1-1.6.19,1.20.1,forge,guardvillagers-1.20.1-1.6.19.jar,both,modrinth,client=required server=required,0,4,32,200,0,,4,active
+refinedstorageaddons,Refined Storage Addons,0.10.0,1.20.1,forge,refinedstorageaddons-0.10.0.jar,both,jar-content,"not on Modrinth; registers content (6 blocks/items, 4 data files)",0,4,2,33,0,refinedstorage,4,active
+gravestone,GraveStone Mod,1.20.1-1.0.35,1.20.1,forge,gravestone-forge-1.20.1-1.0.35.jar,both,jar-content,"not on Modrinth; registers content (6 blocks/items, 11 data files)",1,2,4,309.7,0,,3,active
+integrated_stronghold,Integrated Stronghold,1.1.2+1.20.1-forge,1.20.1,forge,integrated_stronghold-1.1.2+1.20.1-forge.jar,both,jar-content,"not on Modrinth; registers content (9 blocks/items, 183 data files)",0,3,6,5131.7,0,integrated_api;create;supplementaries;quark,3,disabled-lot1
+sophisticatedcore,Sophisticated Core,1.5.41.2500,1.20.1,forge,sophisticatedcore-1.20.1-1.5.41.2500.jar,both,jar-content,"not on Modrinth; registers content (14 blocks/items, 9 data files)",0,3,18,1744.4,0,,3,active
+cobbledex,Cobblemon Pokedex (Cobbledex),1.1.0,1.20.1,forge,cobbledex-1.20.1-forge-1.1.0.jar,both,modrinth,client=required server=required,0,2,32,467.7,0,cobblemon,2,active
+everlastingabilities,EverlastingAbilities,2.3.1,1.20.1,forge,EverlastingAbilities-1.20.1-2.3.1.jar,both,jar-content,"not on Modrinth; registers content (2 blocks/items, 5 data files)",0,2,3,192,0,cyclopscore,2,active
+guideme,GuideME,20.1.15,1.20.1,forge,guideme-20.1.15.jar,both,modrinth,client=required server=required,0,2,14,9194.2,0,,2,active
+obscure_api,Obscure API,18,1.20.1,forge,obscure_api-18.jar,both,modrinth,client=required server=required,0,2,19,1101.9,1,,2,active
+origins,Origins (Forge),1.20.1-1.10.0.9,1.20.1,forge,origins-forge-1.20.1-1.10.0.9-all.jar,both,modrinth,client=required server=required,1,1,18,2253.8,3,calio;apoli,2,active
+syp,Save Your Pets,1.0.9,1.20.1,forge,SaveYourPets-1.20.1-1.0.9.jar,both,jar-content,"not on Modrinth; registers content (4 blocks/items, 11 data files)",0,2,2,66.1,0,,2,active
+cobblepedia,Cobblemon PokÃ©pedia: Cobblepedia,0.6.8,1.20.1,forge,Cobblepedia-Forge-0.6.8.jar,both,modrinth,client=required server=required,0,1,54,6872,0,patchouli;cobblemon,1,active
+crlib,CRLib,1.0.1,1.20.1,forge,crlib-1.0.1.jar,both,modrinth,client=required server=required,0,1,1,43.6,0,,1,active
+cyclopscore,Cyclops Core,1.22.5,1.20.1,forge,CyclopsCore-1.20.1-1.22.5.jar,both,jar-content,"not on Modrinth; registers content (4 blocks/items, 2 data files)",0,1,5,902.5,0,,1,active
+dummmmmmy,MmmMmmMmmMmm,1.20-2.0.11,1.20.1,forge,dummmmmmy-1.20-2.0.12-forge.jar,both,modrinth,client=required server=required,0,1,10,820,0,moonlight,1,active
+ftblibrary,FTB Library (NeoForge),2001.2.13,1.20.1,forge,ftb-library-forge-2001.2.13.jar,both,jar-content,"not on Modrinth; registers content (4 blocks/items, 0 data files)",0,1,105,762.3,0,architectury,1,active
+ftbultimine,FTB Ultimine (NeoForge),2001.1.8,1.20.1,forge,ftb-ultimine-forge-2001.1.8.jar,both,jar-content,"not on Modrinth; registers content (2 blocks/items, 10 data files)",0,1,1,126.6,0,architectury;ftblibrary,1,active
+jrftl,Just Another Rotten Flesh to Leather Mod,1.6.0,1.20.1,forge,JRFTL-1.20.1-1.6.0.jar,both,modrinth,client=required server=required,0,1,1,14.2,0,,1,active
+kubejs,KubeJS,2001.6.5-build.26,1.20.1,forge,kubejs-forge-2001.6.5-build.26.jar,both,modrinth,client=optional server=optional,0,1,9,1619.9,0,rhino;architectury,1,active
+libx,LibX,1.20.1-5.0.12,1.20.1,forge,LibX-1.20.1-5.0.12.jar,both,modrinth,client=required server=required,0,1,1,1223.6,0,,1,active
+mcjtylib,McJtyLib,1.20-8.0.12,1.20.1,forge,mcjtylib-1.20-8.0.12.jar,both,jar-content,"not on Modrinth; registers content (1 blocks/items, 0 data files)",1,0,1,697.1,0,,1,active
+moonlight,Moonlight Lib,1.20-2.16.39,1.20.1,forge,moonlight-1.20-2.16.39-forge.jar,both,modrinth,client=required server=required,0,1,25,1390.1,0,,1,active
+netherite_horse_armor,Simple Netherite Horse Armor,1.20.1-2.0a,1.20.1,forge,netherite_horse_armor-forge-1.20.1-2.0a.jar,both,modrinth,client=required server=required,0,1,2,22,0,,1,active
+rarcompat,Reliquified Artifacts,0.5,1.20.1,forge,rarcompat-1.20.1-0.5.jar,both,modrinth,client=required server=required,0,1,60,400.3,0,curios;octolib;artifacts;relics,1,active
+skill_tree_rpgs,Skill Tree (RPG Series),1.6.2,1.20.1,forge,skill_tree-forge-1.6.2+1.20.1.jar,both,modrinth,client=required server=required,0,1,111,2898,0,spell_engine;spell_power;puffish_skills,1,active
+solcarrot,Spice of Life: Carrot Edition,1.15.1,1.20.1,forge,solcarrot-1.20.1-1.15.1.jar,both,jar-content,"not on Modrinth; registers content (2 blocks/items, 5 data files)",0,1,2,101.7,0,,1,active
+tiab,Time in a Bottle,4.1.1-mc1.20.1,1.20.1,forge,time-in-a-bottle-4.1.1-mc1.20.1.jar,both,jar-content,"not on Modrinth; registers content (2 blocks/items, 2 data files)",0,1,1,56.1,0,,1,active
+treechop,HT's TreeChop,0.19.0,1.20.1,forge,TreeChop-1.20.1-forge-0.19.0-fixed.jar,both,jar-content,"not on Modrinth; registers content (2 blocks/items, 15 data files)",1,0,1,505.1,0,,1,active
+upgrader,Upgrader items,1.2.1,1.20.1,forge,upgrader-forge-1.2.1+1.20.1.jar,both,modrinth,client=required server=required,0,1,1,272.6,0,,1,active
+accessories,Accessories,1.0.0-beta48+1.20.1,1.20.1,forge,accessories-neoforge-1.0.0-beta.48+1.20.1.jar,both,modrinth,client=required server=required,0,0,55,1054.7,0,cloth_config,0,active
+advancementplaques,Advancement Plaques,1.6.9,1.20.1,forge,AdvancementPlaques-1.20.1-forge-1.6.9.jar,client,modrinth,server_side=unsupported,0,0,2,204,0,iceberg,0,active
+ambientsounds,AmbientSounds,6.3.11,1.20.1,forge,AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar,client,modrinth,server_side=unsupported,0,0,0,52180.4,0,creativecore,0,active
+attributeslib,Apothic Attributes,1.3.7,1.20.1,forge,ApothicAttributes-1.20.1-1.3.7.jar,both,modrinth,client=required server=required,0,0,10,222.2,0,placebo,0,active
+appleskin,AppleSkin,2.5.1+mc1.20.1,1.20.1,forge,appleskin-forge-mc1.20.1-2.5.1.jar,both,modrinth,client=optional server=optional,0,0,1,46.3,0,,0,active
+architectury,Architectury API,9.2.14,1.20.1,forge,architectury-9.2.14-forge.jar,both,modrinth,client=required server=required,0,0,0,567,0,,0,active
+armor_model_api,Armor Model API,1.0.0+1.20.1,1.20.1,forge,armor_model_api-forge-1.0.0+1.20.1.jar,both,modrinth,client=required server=required,0,0,0,84.7,0,,0,active
+ash_api,Ash API,3.0.2+1.20.1,1.20.1,forge,ash_api-forge-3.0.2+1.20.1.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,38.1,0,,0,active
+athena,Athena,3.1.2,1.20.1,forge,athena-forge-1.20.1-3.1.2.jar,client,modrinth,server_side=unsupported,0,0,0,89.7,0,,0,active
+attributefix,AttributeFix,21.0.5,1.20.1,forge,AttributeFix-Forge-1.20.1-21.0.5.jar,both,modrinth,client=required server=required,0,0,1,19,0,,0,active
+backported_wolves,Backported Wolves,1.20.x+2.0.0,1.20.1,forge,backported_wolves-forge-1.20.x+2.0.0.jar,both,modrinth,client=required server=required,0,0,28,1040.9,0,architectury,0,active
+badoptimizations,BadOptimizations,2.4.1,1.20.1,forge,BadOptimizations-2.4.1-1.20.1.jar,client,modrinth,server_side=unsupported,0,0,0,449.4,0,,0,active
+badpackets,bad packets,0.4.3,1.20.1,forge,badpackets-forge-0.4.3.jar,both,modrinth,client=optional server=optional,0,0,0,27.3,0,,0,active
+balm,Balm,7.3.44,1.20.1,forge,balm-forge-1.20.1-7.3.44.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 34 data files)",0,0,0,548.6,1,,0,active
+bettercombat,Better Combat,1.9.0+1.20.1,1.20.1,forge,bettercombat-forge-1.9.0+1.20.1.jar,both,modrinth,client=required server=required,0,0,0,1029.6,0,playeranimator;cloth_config,0,active
+betterfpsdist,Better Fps - Render Distance,1.20.1-6.0,1.20.1,forge,betterfpsdist-1.20.1-6.0.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,0,19.5,0,cupboard,0,active
+bettersearch,Better Search,1.6.4,1.20.1,forge,bettersearch-forge-1.20.1-1.6.4.jar,client,modrinth,server_side=unsupported,0,0,43,764.9,0,,0,active
+bettervillage,Better Villages - Forge,3.3.1,1.20.1,forge,bettervillage-forge-1.20.1-3.3.1-all.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 269 data files)",0,0,0,2551.3,1,libraryferret,0,disabled-lot1
+bocchium,Bocchium,1.20.1-0.0.3,1.20.1,forge,bocchium-1.20.1-0.0.3.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,0,10,0,,0,active
+bookshelf,Bookshelf,20.2.15,1.20.1,forge,Bookshelf-Forge-1.20.1-20.2.15.jar,both,modrinth,client=required server=required,0,0,0,335.9,0,,0,active
+botarium,Botarium,2.3.4,1.20.1,forge,botarium-forge-1.20.1-2.3.4.jar,both,modrinth,client=required server=required,0,0,0,153.9,0,,0,active
+brandonscore,Brandons Core,3.2.1.302,1.20.1,forge,BrandonsCore-1.20.1-3.2.1.302-universal.jar,both,modrinth,client=required server=required,0,0,125,1326.4,0,codechickenlib,0,active
+bridgingmod,Bridging Mod,2.5.1+1.20.1,1.20.1,forge,BridgingMod-2.5.1+1.20.1.forge-release.jar,client,modrinth,server_side=unsupported,0,0,5,3497.3,0,yet_another_config_lib_v3,0,active
+caelus,Caelus API,3.2.0+1.20.1,1.20.1,forge,caelus-forge-3.2.0+1.20.1.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 2 data files)",0,0,0,39.2,0,,0,active
+carryon,Carry On,2.1.2.7,1.20.1,forge,carryon-forge-1.20.1-2.1.2.7.jar,both,modrinth,client=required server=required,0,0,0,429.2,1,,0,active
+charmofundying,Charm of Undying,6.5.0+1.20.1,1.20.1,forge,charmofundying-forge-6.5.0+1.20.1.jar,both,modrinth,client=required server=required,0,0,0,165.5,1,curios,0,active
+chat_heads,Chat Heads,0.15.7,1.20.1,forge,chat_heads-0.15.7-forge-1.20.jar,client,modrinth,server_side=unsupported,0,0,0,707.9,0,,0,active
+climaterivers,Climate Rivers,20.1.0,1.20.1,forge,ClimateRivers-v20.1.0-1.20.1-Forge.jar,server,modrinth,client_side=unsupported,0,0,0,51.5,0,puzzleslib;terrablender,0,disabled-lot1
+cloth_config,Cloth Config API,11.1.136,1.20.1,forge,cloth-config-11.1.136-forge.jar,both,modrinth,client=optional server=optional,0,0,1,1153.7,0,,0,active
+clumps,Clumps,12.0.0.4,1.20.1,forge,Clumps-forge-1.20.1-12.0.0.4.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,19.8,0,,0,active
+tmtcop,Cobblemon O' Plenty,2.0.0,1.20.1,forge,Cobblemon O' Plenty 1.20.1 B.2.0.jar,review,none,not on Modrinth; no side signal in the jar,0,0,1,42,0,biomesoplenty;cobblemon,0,disabled-lot1
+cobblemonintegrations,Cobblemon Integrations,1.0.7,1.20.1,forge,cobblemonintegrations-1.20.1-1.0.7.jar,both,modrinth,client=required server=required,0,0,11,166.2,0,cobblemon,0,active
+cobblemonrider,CobblemonRider,1.2.4,1.20.1,forge,cobblemonrider-1.2.4.jar,both,modrinth,client=required server=required,0,0,2,48.2,0,,0,active
+spawn_notification,Cobblemon Spawn Notification,1.5-forge-1.2.0,1.20.1,forge,cobblemon-spawn-notification-1.5-forge-1.2.0.jar,server,modrinth,client_side=unsupported,0,0,0,73.5,0,cobblemon,0,active
+cobblemontrainers,CobblemonTrainers (Discontinued),1.1.11+1.5.2,1.20.1,forge,CobblemonTrainers-1.1.11+1.5.2-forge.jar,server,modrinth,client_side=unsupported,0,0,0,213.4,0,architectury;cobblemon,0,active
+cobweb,Cobweb,1.0.1,1.20.1,forge,cobweb-forge-1.20.1-1.0.1.jar,both,modrinth,client=required server=required,0,0,0,85,0,,0,active
+codechickenlib,CodeChicken Lib,4.4.0.528,1.20.1,forge,CodeChickenLib-1.20.1-4.4.0.528-universal.jar,both,modrinth,client=optional server=optional,0,0,21,1439,0,,0,active
+combatroll,Combat Roll,1.3.3+1.20.1,1.20.1,forge,combatroll-forge-1.3.3+1.20.1.jar,both,modrinth,client=required server=required,0,0,3,212.9,0,playeranimator;cloth_config,0,active
+configured,Configured,2.2.3,1.20.1,forge,configured-forge-1.20.1-2.2.3.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,2,409.1,0,,0,active
+connectiblechains,Connectible Chains [FORGE],1.1.0,1.20.1,forge,Connectible Chains-forge-1.20.1-1.1.1.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 2 data files)",0,0,0,171.3,0,,0,active
+Connector-1.0.0-beta.49+1.20.1,Sinytra Connector,1.0.0-beta.49+1.20.1,1.20.1,forge,Connector-1.0.0-beta.49+1.20.1.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,4927.8,1,,0,disabled-lot1
+continuity,Continuity,3.0.0+1.20.1.forge,1.20.1,forge,continuity-3.0.0+1.20.1.forge.jar,client,modrinth,server_side=unsupported,0,0,0,992.8,0,connectormod;fabric_api,0,disabled-lot1
+controlling,Controlling,12.0.2,1.20.1,forge,Controlling-forge-1.20.1-12.0.2.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,0,112.6,0,searchables,0,active
+coroutil,CoroUtil,1.20.1-1.3.7,1.20.1,forge,coroutil-forge-1.20.1-1.3.7.jar,both,modrinth,client=required server=required,0,0,0,62.7,0,,0,active
+cosmeticarmorreworked,Cosmetic Armor Reworked,1.20.1-v1a,1.20.1,forge,cosmeticarmorreworked-1.20.1-v1a.jar,review,none,not on Modrinth; no side signal in the jar,0,0,1,86.7,0,,0,active
+craftingtweaks,Crafting Tweaks,18.2.9,1.20.1,forge,craftingtweaks-forge-1.20.1-18.2.9.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,225.3,0,balm,0,active
+creativecore,CreativeCore,2.12.42,1.20.1,forge,CreativeCore_FORGE_v2.12.42_mc1.20.1.jar,client,jar-deps,"Library: optional on each side, required only where a dependent mod is installed. In kitchensink only AmbientSounds (client) needs it. A server copy rejects clients without it (2026-12-08)",0,0,1,1117.9,0,,0,active
+cryonicconfig,Cryonic Config,1.0.0+mc1.20.1,1.20.1,forge,cryonicconfig-forge-1.0.0+mc1.20.1.jar,both,modrinth,client=optional server=optional,0,0,0,130.6,0,,0,active
+cucumber,Cucumber Library,7.0.16,1.20.1,forge,Cucumber-1.20.1-7.0.16.jar,both,modrinth,client=required server=required,0,0,2,265.1,0,,0,active
+culllessleaves,Cull Less Leaves Reforged,1.20.1-1.0.5,1.20.1,forge,CullLessLeaves-Reforged-1.20.1-1.0.5.jar,client,modrinth,server_side=unsupported,0,0,0,21.9,0,,0,active
+cupboard,Cupboard,1.20.1-4.2,1.20.1,forge,cupboard-1.20.1-4.2.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,32.6,0,,0,active
+curios,Curios API,5.14.1+1.20.1,1.20.1,forge,curios-forge-5.14.1+1.20.1.jar,both,modrinth,client=required server=required,0,0,16,388.7,0,,0,active
+curiotiab,Time in a bottle Curio Support,1.20.1-2.0.2,1.20.1,forge,curiotiab-1.20.1-2.0.2.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 3 data files)",0,0,1,41.1,0,curios;tiab,0,active
+darkorb,DarkOrb,1.0.3,1.20.1,forge,darkorb-forge-1.20.1-1.0.3.jar,both,modrinth,client=required server=required,0,0,0,6.4,0,,0,active
+defaultoptions,Default Options,18.0.5,1.20.1,forge,defaultoptions-forge-1.20.1-18.0.5.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,0,99,0,balm,0,active
+diagonalfences,Diagonal Fences,8.1.5,1.20.1,forge,DiagonalFences-v8.1.5-1.20.1-Forge.jar,both,modrinth,client=required server=required,0,0,0,178.2,1,puzzleslib;diagonalblocks,0,active
+diagonalwalls,Diagonal Walls,8.0.4,1.20.1,forge,DiagonalWalls-v8.0.4-1.20.1-Forge.jar,both,modrinth,client=required server=required,0,0,0,169.5,1,puzzleslib;diagonalblocks,0,active
+diagonalwindows,Diagonal Windows,8.1.5,1.20.1,forge,DiagonalWindows-v8.1.5-1.20.1-Forge.jar,both,modrinth,client=required server=required,0,0,0,178.8,1,puzzleslib;diagonalblocks,0,active
+diet,Diet,2.1.1+1.20.1,1.20.1,forge,diet-forge-2.1.1+1.20.1.jar,both,modrinth,client=required server=required,0,0,1,359.8,1,,0,active
+distanthorizons,Distant Horizons,3.3.3,1.20.1,forge,DistantHorizons-3.3.3-1.20.1-fabric-forge.jar,both,modrinth,client=optional server=optional,0,0,5,27051.3,0,,0,active
+dynamic_fps,Dynamic FPS,3.11.4,1.20.1,forge,dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar,client,modrinth,server_side=unsupported,0,0,28,392.9,0,,0,active
+easyanvils,Easy Anvils,8.0.2,1.20.1,forge,EasyAnvils-v8.0.2-1.20.1-Forge.jar,both,modrinth,client=required server=required,0,0,1,138.4,0,puzzleslib,0,active
+easymagic,Easy Magic,8.0.1,1.20.1,forge,EasyMagic-v8.0.1-1.20.1-Forge.jar,both,modrinth,client=required server=required,0,0,1,113.2,0,puzzleslib,0,active
+easyshulkerboxes,Easy Shulker Boxes,8.0.2,1.20.1,forge,EasyShulkerBoxes-v8.0.2-1.20.1-Forge.jar,both,modrinth,client=required server=required,0,0,1,568.1,1,puzzleslib;puzzlesapi,0,active
+effortlessbuildingverticalcircles,Effortless Building: Extra Orientations,1.5.0+1.20.1-forge,1.20.1,forge,effortlessbuilding-extra-orientations-forge-1.20.1-1.5.0+1.20.1-forge.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,63.6,0,,0,active
+elytraslot,Elytra Slot,6.4.4+1.20.1,1.20.1,forge,elytraslot-forge-6.4.4+1.20.1.jar,both,modrinth,client=required server=required,0,0,0,98.3,1,curios;caelus,0,active
+embeddium,Embeddium,0.3.31+mc1.20.1,1.20.1,forge,embeddium-0.3.31+mc1.20.1.jar,client,modrinth,server_side=unsupported,0,0,2,1289.7,1,,0,active
+emotecraft,Emotecraft,2.2.7-b.build.50,1.20.1,forge,emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar,client,modrinth,"cliente obrigatorio, servidor opcional",0,0,4,664.3,0,playeranimator,0,active
+enchdesc,Enchantment Descriptions,17.1.21,1.20.1,forge,EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar,client,modrinth,"cliente obrigatorio, servidor opcional",0,0,1,65.3,0,bookshelf,0,active
+entity_model_features,[EMF] Entity Model Features,3.3.12,1.20.1,forge,entity_model_features-3.3.12-1.20.1-forge.jar,client,modrinth,server_side=unsupported,0,0,1,821,0,entity_texture_features,0,active
+entity_texture_features,[ETF] Entity Texture Features,7.2.7,1.20.1,forge,entity_texture_features-7.2.7-1.20.1-forge.jar,client,modrinth,server_side=unsupported,0,0,14,980.8,0,,0,active
+entityculling,Entity Culling,1.12.2,1.20.1,forge,entityculling-forge-1.12.2-mc1.20.1.jar,client,modrinth,server_side=unsupported,0,0,0,1493.5,0,,0,active
+epherolib,EpheroLib,0.1.2,1.20.1,forge,EpheroLib-1.20.1-FORGE-1.2.0.jar,review,none,not on Modrinth; no side signal in the jar,0,0,1,739.1,0,,0,active
+fabric_api,Forgified Fabric API,0.92.6+1.11.15+1.20.1,1.20.1,forge,fabric-api-0.92.6+1.11.15+1.20.1.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,2994,45,,0,disabled-lot1
+ferritecore,FerriteCore,6.0.1,1.20.1,forge,ferritecore-6.0.1-forge.jar,both,modrinth,client=optional server=optional,0,0,0,120.2,0,,0,active
+flerovium,Flerovium,1.2.19,1.20.1,forge,flerovium-forge-1.20.1-1.2.19-all.jar,client,modrinth,server_side=unsupported,0,0,0,248.1,1,embeddium,0,active
+flib,FLIB,0.0.16,1.20.1,forge,flib-1.20.1-0.0.16.jar,both,modrinth,client=required server=required,0,0,5,270.4,0,,0,active
+framework,Framework,0.8.0,1.20.1,forge,framework-forge-1.20.1-0.8.0.jar,review,none,not on Modrinth; no side signal in the jar,0,0,1,374.9,0,,0,active
+fzzy_config,Fzzy Config,0.7.7+1.20.1+forge,1.20.1,forge,fzzy_config-0.7.7+1.20.1+forge.jar,both,modrinth,client=required server=required,0,0,128,2341,0,kotlinforforge,0,active
+glitchcore,GlitchCore,0.0.1.1,1.20.1,forge,GlitchCore-forge-1.20.1-0.0.1.1.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,85.5,0,,0,active
+gml-4.0.11-all,GroovyModLoader (GML),4.0.11,1.20.1,forge,gml-4.0.11-all.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,10864.8,6,,0,active
+gpumemleakfix,fix GPU memory leak,1.20.1-1.8,1.20.1,forge,gpumemleakfix-1.20.1-1.8.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,0,7.8,0,,0,active
+harvest_with_ease,Harvest with ease,9.4.0,1.20.1,forge,harvest-with-ease-forge-1.20.1-9.4.0.jar,server,modrinth,client_side=unsupported,0,0,0,472.2,0,cobweb,0,active
+highlighter,Item Highlighter,1.1.9,1.20.1,forge,Highlighter-1.20.1-forge-1.1.9.jar,client,modrinth,server_side=unsupported,0,0,1,28.7,0,iceberg,0,active
+iceberg,Iceberg,1.1.25,1.20.1,forge,Iceberg-1.20.1-forge-1.1.25.jar,both,modrinth,client=required server=required,0,0,0,131.4,0,,0,active
+immediatelyfast,ImmediatelyFast,1.5.5+1.20.4,1.20.1,forge,ImmediatelyFast-Forge-1.5.5+1.20.4.jar,client,modrinth,server_side=unsupported,0,0,0,519.6,0,,0,active
+immersivelanterns,Toni's Immersive Lanterns,1.0.6,1.20.1,forge,immersivelanterns-forge-1.0.6-1.20.1.jar,both,modrinth,client=required server=required,0,0,1,358.7,0,txnilib;sodiumdynamiclights,0,active
+immersiveui,Immersive UI,0.3.0,1.20.1,forge,ImmersiveUI-FORGE-0.3.0.jar,client,modrinth,server_side=unsupported,0,0,1,392.1,0,octolib,0,active
+integrated_api,Integrated API,1.10.0,1.20.1,forge,integrated_api-forge-1.20.1-1.10.0.jar,both,modrinth,client=required server=required,0,0,0,710.7,0,,0,disabled-lot1
+invtweaks,Inventory Tweaks - ReFoxed,1.2.2,1.20.1,forge,invtweaks-1.20.1-1.2.2.jar,review,jar-hint,not on Modrinth; displayTest=IGNORE_ALL_VERSION (often client-only),0,0,1,73.3,0,,0,active
+inzhefopcore,inzhefop's Core,1.0.0,1.20.1,forge,inzhefopcore-1.0.0-forge-1.20.1.jar,review,none,not on Modrinth; no side signal in the jar,0,0,1,739.1,1,,0,active
+itemproductionlib,Item Production Lib,1.0.2b,1.20.1,forge,ItemProductionLib-1.20.1-1.0.2b-all.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,166.9,1,,0,active
+jade,Jade ð,11.13.3+forge,1.20.1,forge,Jade-1.20.1-Forge-11.13.3.jar,both,modrinth,client=optional server=optional,0,0,1,540.5,0,,0,active
+jadeaddons,Jade Addons (Neo/Forge),5.5.1+forge,1.20.1,forge,JadeAddons-1.20.1-Forge-5.5.1.jar,both,modrinth,client=optional server=optional,0,0,0,89.6,0,jade,0,active
+jei,Just Enough Items (JEI),15.74.0.234,1.20.1,forge,jei-1.20.1-forge-15.74.0.234.jar,both,modrinth,client=optional server=optional,0,0,51,4693.3,1,mezz_config,0,removed
+journeymap,JourneyMap,1.20.1-6.0.8,1.20.1,forge,journeymap-forge-1.20.1-6.0.8.jar,both,modrinth,client=optional server=optional,0,0,413,4258.1,3,commonnetworking,0,active
+justenoughprofessions,Just Enough Professions (JEP),3.0.1,1.20.1,forge,JustEnoughProfessions-forge-1.20.1-3.0.1.jar,review,none,not on Modrinth; no side signal in the jar,0,0,2,24,0,jei,0,active
+kotlinforforge-4.13.0-all,,,1.20.1,forge,kotlinforforge-4.13.0-all.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,7941,3,,0,active
+krypton,Krypton Reforged,0.2.3,1.20.1,forge,KryptonReforged-0.2.3.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,201.9,0,,0,active
+leavesbegone,Leaves Be Gone,8.0.0,1.20.1,forge,LeavesBeGone-v8.0.0-1.20.1-Forge.jar,server,modrinth,client_side=unsupported,0,0,0,48.9,0,puzzleslib,0,active
+legendarytooltips,Legendary Tooltips,1.4.5,1.20.1,forge,LegendaryTooltips-1.20.1-forge-1.4.5.jar,client,modrinth,server_side=unsupported,0,0,1,54,0,iceberg;prism,0,active
+lmft,Load My F***ing Tags,1.0.4+1.20.1,1.20.1,forge,lmft-1.0.4+1.20.1-forge.jar,server,modrinth,client_side=unsupported,0,0,0,174.4,0,,0,active
+lootintegrations,Loot Integrations,1.20.1-4.9,1.20.1,forge,lootintegrations-1.20.1-4.9.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 11 data files)",0,0,0,42.5,0,cupboard,0,active
+lunar,Lunar,0.2.7,1.20.1,forge,Lunar-forge-1.20.1-0.2.7.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,9,98.2,0,,0,active
+mantle,Mantle,1.11.128,1.20.1,forge,Mantle-1.20.1-1.11.128.jar,both,modrinth,client=required server=required,0,0,15,1629.1,0,,0,active
+maxhealthfix,Max Health Fix,12.0.4,1.20.1,forge,MaxHealthFix-Forge-1.20.1-12.0.4.jar,both,modrinth,client=required server=required,0,0,0,10.5,0,,0,active
+mca_ev_compat,MCA Reborn x Easy Villagers Compat,1.2.2,1.20.1,forge,mca-ev-compat-1.20.1-1.2.2.jar,both,modrinth,client=required server=required,0,0,0,147.6,0,easy_villagers;mca,0,active
+mcwpaintings,Macaw's Paintings,1.1.0,1.20.1,forge,mcw-paintings-1.1.0-mc1.20.1forge.jar,both,modrinth,client=required server=required,0,0,90,171.5,0,,0,active
+memoryleakfix,Memory Leak Fix,1.1.5,1.20.1,forge,memoryleakfix-forge-1.17+-1.1.5.jar,both,modrinth,client=optional server=optional,0,0,0,222.6,0,,0,active
+mezz_config,MezzConfig,0.7.1,1.20.1,forge,mezz_config-1.20.1-forge-0.7.1.jar,both,modrinth,client=optional server=optional,0,0,0,378,0,,0,active
+mobtimizations,Mobtimizations - Entity Performance Fixes,1.20.1-1.0.1,1.20.1,forge,mobtimizations-forge-1.20.1-1.0.1.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,27.3,0,coroutil,0,active
+modernfix,ModernFix,5.28.8+mc1.20.1,1.20.1,forge,modernfix-forge-5.28.8+mc1.20.1.jar,both,modrinth,client=optional server=optional,0,0,0,1021.1,1,,0,active
+moremobvariants,More Mob Variants,1.3.0.1,1.20.1,forge,moremobvariants-forge+1.20.1-1.3.0.1.jar,both,modrinth,client=required server=required,0,0,113,371.1,0,,0,active
+mousetweaks,Mouse Tweaks,2.25.1,1.20.1,forge,MouseTweaks-forge-mc1.20.1-2.25.1.jar,client,modrinth,server_side=unsupported,0,0,0,74.5,0,,0,active
+mrpgc_skill_tree,More RPG Classes - Skill Tree (RPG Series Plus),1.3.0,1.20.1,forge,mrpgc_skill_tree-forge-1.3.0+1.20.1.jar,both,modrinth,client=required server=required,0,0,114,1555.5,0,spell_engine;skill_tree_rpgs;puffish_skills;ranged_weapon_api;more_rpg_classes,0,active
+netherportalfix,NetherPortalFix,13.0.1,1.20.1,forge,netherportalfix-forge-1.20-13.0.1.jar,review,none,not on Modrinth; no side signal in the jar,0,0,1,212.7,0,balm,0,active
+noisiumed,Noisiumed,3.0.6+mc1.20-1.20.1,1.20.1,forge,noisiumed-forge-3.0.6+mc1.20-1.20.1.jar,server,modrinth,client_side=unsupported,0,0,0,213,0,,0,active
+noseenotick,"No See, No Tick",2.0.0-build.9999,1.20.1,forge,NoSeeNoTick-2.0.0-1.20.1.jar,server,modrinth,client_side=unsupported,0,0,0,150.5,0,,0,active
+octolib,ShatterLib | OctoLib,0.5.0.2,1.20.1,forge,OctoLib-FORGE-0.5.0.2-1.20.1.jar,both,modrinth,client=required server=required,0,0,0,415.4,0,architectury,0,active
+oculus,Oculus,1.8.0,1.20.1,forge,oculus-mc1.20.1-1.8.0.jar,client,modrinth,server_side=unsupported,0,0,1,2784.3,0,,0,active
+packetfixer,Packet Fixer,3.3.2,1.20.1,forge,packetfixer-3.3.2-1.18-1.20.4-merged.jar,both,modrinth,client=optional server=optional,0,0,0,184.2,0,,0,active
+paintings,Paintings ++,11.0.0.2,1.20.1,forge,Paintings-forge-1.20.1-11.0.0.2.jar,review,none,not on Modrinth; no side signal in the jar,0,0,74,187.8,0,,0,active
+particle_core,Particle Core,0.3.3+1.20.1+forge,1.20.1,forge,particle_core-0.3.3+1.20.1+forge.jar,client,modrinth,server_side=unsupported,0,0,0,755.3,0,kotlinforforge;fzzy_config,0,active
+paxi,Paxi,1.20-Forge-4.0,1.20.1,forge,Paxi-1.20-Forge-4.0.jar,both,modrinth,client=optional server=optional,0,0,0,94.6,0,yungsapi,0,active
+pehkui,Pehkui,3.8.2+1.20.1-forge,1.20.1,forge,Pehkui-3.8.2+1.20.1-forge.jar,both,modrinth,client=required server=required,0,0,0,655.9,0,,0,active
+pingwheel,Ping Wheel,1.12.1,1.20.1,forge,Ping-Wheel-1.12.1-forge-1.20.1.jar,both,modrinth,client=required server=required,0,0,2,153.6,0,,0,active
+placebo,Placebo,8.6.3,1.20.1,forge,Placebo-1.20.1-8.6.3.jar,both,modrinth,client=optional server=optional,0,0,16,275.9,0,,0,active
+playeranimator,playerAnimator,1.0.2-rc1+1.20,1.20.1,forge,player-animation-lib-forge-1.0.2-rc1+1.20.jar,both,modrinth,client=required server=required,0,0,0,177.2,0,,0,active
+polymorph,Polymorph,0.49.11+1.20.1,1.20.1,forge,polymorph-forge-0.49.11+1.20.1.jar,both,modrinth,client=required server=required,0,0,1,294.9,1,,0,active
+preloading-tricks-3.7.3,Preloading Tricks,,1.20.1,forge,preloading-tricks-3.7.3.jar,both,modrinth,client=optional server=optional,0,0,0,1718.2,0,,0,active
+presencefootsteps,Presence Footsteps (Forge),1.20.1-1.9.1-beta.1,1.20.1,forge,PresenceFootsteps-1.20.1-1.9.1-beta.1.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,0,6914.7,0,,0,active
+prism,Prism,1.0.5,1.20.1,forge,Prism-1.20.1-forge-1.0.5.jar,client,jar-deps,"Library: only LegendaryTooltips (client) needs it in kitchensink. No packets, registries or event handlers; only mixin is client; DisplayTest accepts any (2026-12-08)",0,0,0,51,0,,0,active
+puffish_skills,Pufferfish's Skills,0.19.2,1.20.1,forge,puffish_skills-0.19.2-1.20-forge.jar,both,modrinth,client=required server=required,0,0,0,631.4,0,,0,active
+pulse_trims,Pulse Trims,1.0.2,1.20.1,forge,pulse_trims-1.0.2-forge-1.20.1.jar,client,modrinth,server_side=unsupported,0,0,4,104.8,0,,0,active
+puzzleslib,Puzzles Lib,8.1.36,1.20.1,forge,PuzzlesLib-v8.1.36-1.20.1-Forge.jar,both,modrinth,client=optional server=optional,0,0,0,1748.1,2,puzzlesaccessapi,0,active
+radium,Radium,0.12.4+git.26c9d8e,1.20.1,forge,radium-mc1.20.1-0.12.4+git.26c9d8e.jar,server,modrinth,client_side=unsupported,0,0,0,696.7,0,,0,active
+ranged_weapon_api,Ranged Weapon API,2.3.4+1.20.1,1.20.1,forge,ranged_weapon_api-forge-2.3.4+1.20.1.jar,both,modrinth,client=required server=required,0,0,2,776,0,,0,active
+redirected,Redirected,1.0.0,1.20.1,forge,redirected-forge-1.0.0-1.20.1.jar,both,modrinth,client=required server=required,0,0,1,406.9,0,txnilib,0,active
+regrowth,Regrowth,46.32.1,1.20.1,forge,regrowth-1.20-46.32.1.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 6 data files)",0,0,1,108.8,0,,0,disabled-lot1
+resourcefulconfig,Resourceful Config,2.1.3,1.20.1,forge,resourcefulconfig-forge-1.20.1-2.1.3.jar,both,modrinth,client=optional server=optional,0,0,0,133.7,0,,0,active
+resourcefullib,Resourceful Lib,2.1.29,1.20.1,forge,resourcefullib-forge-1.20.1-2.1.29.jar,both,modrinth,client=required server=required,0,0,0,422.6,0,,0,active
+rhino,Rhino,2001.2.3-build.10,1.20.1,forge,rhino-forge-2001.2.3-build.10.jar,both,modrinth,client=optional server=optional,0,0,0,1756.1,0,,0,active
+ruokmod,RuOK,1.7.2,1.20.1,forge,ruok-forge_1.20.1-1.7.2.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,0,323.2,0,cloth_config,0,active
+saturn,Saturn,0.1.3,1.20.1,forge,saturn-mc1.20.1-0.1.3.jar,both,modrinth,client=optional server=optional,0,0,0,90.2,0,,0,active
+searchables,Searchables,1.0.3,1.20.1,forge,Searchables-forge-1.20.1-1.0.3.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,0,75.9,0,,0,active
+shield_api,Shield API,2.2.0+1.20.1,1.20.1,forge,shield_api-forge-2.2.0+1.20.1.jar,both,modrinth,client=required server=required,0,0,0,39.4,0,,0,active
+silentlib,Silent Lib (silentlib),8.0.0,1.20.1,forge,silent-lib-1.20.1-8.0.0.jar,review,none,not on Modrinth; no side signal in the jar,0,0,0,220.7,0,,0,active
+simplytooltips,Simply Tooltips,0.1.5-1.20.1,1.20.1,forge,SimplyTooltips-forge-0.1.5-1.20.1.jar,client,modrinth,server_side=unsupported,0,0,0,5291.7,0,architectury;fzzy_config,0,active
+skinlayers3d,3D Skin Layers,1.11.4,1.20.1,forge,skinlayers3d-forge-1.11.4-mc1.20.1.jar,client,modrinth,server_side=unsupported,0,0,0,2047.2,0,,0,active
+smartbrainlib,SmartBrainLib (Forge/Fabric/Quilt),1.15,1.20.1,forge,SmartBrainLib-forge-1.20.1-1.15.jar,review,jar-hint,not on Modrinth; displayTest=IGNORE_SERVER_VERSION (often client-only),0,0,0,353.8,0,,0,active
+smoothboot,Smooth Boot (Reloaded),0.0.4,1.20.1,forge,smoothboot(reloaded)-mc1.20.1-0.0.4.jar,both,modrinth,client=optional server=optional,0,0,0,40.1,0,,0,active
+sodiumdynamiclights,Sodium Dynamic Lights,1.0.9,1.20.1,forge,sodiumdynamiclights-forge-1.0.10-1.20.1.jar,client,modrinth,server_side=unsupported,0,0,1,499.6,0,,0,active
+sodiumextras,Sodium Extras,1.0.6,1.20.1,forge,sodiumextras-forge-1.0.7-1.20.1.jar,client,modrinth,server_side=unsupported,0,0,1,428.3,0,,0,active
+sodiumoptionsapi,Sodium Options API,1.0.10,1.20.1,forge,sodiumoptionsapi-forge-1.0.10-1.20.1.jar,client,modrinth,server_side=unsupported,0,0,2,433.6,0,,0,active
+spell_power,Spell Power Attributes,1.6.1+1.20.1,1.20.1,forge,spell_power-forge-1.6.1+1.20.1.jar,both,modrinth,client=required server=required,0,0,11,228,0,,0,active
+spoiled,Spoiled,2.2.2,1.20.1,forge,Spoiled-forge-1.20.1-2.2.2.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 9 data files)",0,0,0,86.7,0,,0,active
+structure_pool_api,Structure Pool API,1.2.1+1.20.1,1.20.1,forge,structure_pool_api-forge-1.2.1+1.20.1.jar,both,jar-content,"archers, bards_rpg, jewelry, paladins, wizards require it with side BOTH (mods.toml, 2026-12-08); client_side=unsupported was wrong",0,0,0,743.9,0,,0,active
+tacznpcs,[TACZ] NPCs,2.1.0,1.20.1,forge,tacznpcs-2.1.0-1.20.1.jar,both,modrinth,client=required server=required,0,0,0,82.4,0,,0,disabled-lot1
+terrablender,TerraBlender (Forge),3.0.1.10,1.20.1,forge,TerraBlender-forge-1.20.1-3.0.1.10.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 3 data files)",0,0,0,105,0,,0,disabled-lot1
+toastcontrol,Toast Control,8.0.3,1.20.1,forge,ToastControl-1.20.1-8.0.3.jar,client,modrinth,server_side=unsupported,0,0,2,26.3,0,placebo,0,active
+transparent,Transparent,8.0.1+1.20.1,1.20.1,forge,transparent-forge-8.0.1+1.20.1.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,1,30,0,ash_api,0,active
+travelerstitles,Traveler's Titles,1.20-Forge-4.0.2,1.20.1,forge,TravelersTitles-1.20-Forge-4.0.2.jar,client,modrinth,server_side=unsupported,0,0,0,222.8,0,yungsapi,0,active
+txnilib,TxniLib,1.0.24,1.20.1,forge,txnilib-forge-1.0.24-1.20.1.jar,both,modrinth,client=required server=required,0,0,1,3655.6,0,,0,active
+underground_villages,Underground Villages,2.1.0,1.20.1,forge,UndergroundVillages-forge-1.20.1-2.1.0.jar,both,jar-content,"not on Modrinth; registers content (0 blocks/items, 177 data files)",0,0,0,275.7,0,,0,disabled-lot1
+voicechat,Simple Voice Chat,1.20.1-2.6.22,1.20.1,forge,voicechat-forge-1.20.1-2.6.22.jar,review,none,not on Modrinth; no side signal in the jar,0,0,31,4808,0,,0,active
+watut,What Are They Up To (Watut),1.20.1-1.2.3,1.20.1,forge,watut-forge-1.20.1-1.2.3.jar,both,modrinth,client=required server=required,0,0,37,425.3,0,coroutil,0,active
+weaponmaster_ydm,YDM's Weapon Master,4.2.3,1.20.1,forge,weaponmaster_ydm-forge-1.20.1-4.2.3.jar,both,jar-content,"Client required to see anything; server optional, syncs other players items. Never blocks a join (channel and DisplayTest accept anything); dedicated server boot ok (2026-12-08)",0,0,8,277.3,0,,0,active
+wi_zoom,WI Zoom,1.5-MC1.20.1-Forge,1.20.1,forge,WI-Zoom-1.5-MC1.20.1-Forge.jar,client,jar-hint,"client mixins only, no data/ or content assets; agrees with minecraft-mod-filter (2026-12-06)",0,0,0,138.6,0,,0,active
+yet_another_config_lib_v3,YetAnotherConfigLib (YACL),3.6.6+1.20.1-forge,1.20.1,forge,yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar,both,modrinth,client=optional server=optional,0,0,3,1080,8,,0,active
+yungsapi,YUNG's API,1.20-Forge-4.0.6,1.20.1,forge,YungsApi-1.20-Forge-4.0.6.jar,both,modrinth,client=required server=required,0,0,0,361.8,0,,0,active
+zeta,Zeta,1.0-31,1.20.1,forge,Zeta-1.0-31.jar,both,modrinth,client=required server=required,0,0,0,982.9,1,,0,active

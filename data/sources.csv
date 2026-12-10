@@ -1,0 +1,52 @@
+source,url,license,last_change_seen,last_read,status,use
+UsefulMods,https://github.com/TheUsefulLists/UsefulMods,MIT,2025-12,2026-12-07,mined,"conflicts.csv (documented); candidate mod list; Performance121.md last changed 2025-07-14, repo head 2025-12-21: stale for 2026 versions; MIT confirmed, 2,394 stars"
+MC-Optimization-Guide,https://github.com/Polytetrafluoroethylene-PTFE/MC-Optimization-Guide,GPL-3.0,2026-12-02,2026-12-06,mined,facts only with attribution; conflicts; notes; baselines
+UsefulMinecraft,https://github.com/TheUsefulLists/UsefulMinecraft,MIT,2025-12,2026-12-06,mined,external tools
+ModernFix wiki,https://github.com/embeddedt/ModernFix/wiki,,2026-11,2026-12-06,mined,modernfix config notes
+Embeddium wiki,https://github.com/embeddedt/embeddium/wiki,,2025-02,2026-12-06,mined,embeddium rows
+PackFramework,https://github.com/Den4enko/PackFramework,,2026-07,2026-12-06,mined,modernfix diagnostics; dynamic_fps preset
+AllTheMods lag guide,https://github.com/AllTheMods/alltheguides,,2026-11,2026-12-06,mined,testing note
+Minecraft-startup-flags,https://github.com/Obydux/Minecraft-startup-flags,"none declared (no LICENSE file, 150 stars, pushed 2026-10-29): facts only",2026-10,2026-12-06,mined,JVM note
+Modrinth API v2,https://docs.modrinth.com/api/,API terms (do not relicense metadata),live,2026-12-07,tool,scripts/modrinth_check.py
+Mods Optimizer database,https://github.com/MarkusBordihn/BOs-Mods-Optimizer,"MIT (code, LICENSE.md); GitHub API says NOASSERTION; the data file has no separate license",2025-12-13,2026-12-07,dropped,"346 ids (18 server, 305 client, 23 both), lastUpdated 2025-12-12 on the 1.18.2 branch; 25 overlap with the kitchensink jars and 1-2 disagree (smoothboot, invtweaks); worse than mods.csv. The 48 h update is the client cache TTL, not the file's update rate"
+Sinytra Connector results,https://github.com/Sinytra/Connector,code MIT; table has no stated data license,,2026-12-07,on-demand,"archive round Probe 2.0.0-beta.14+1.21.1 (400 Fabric mods: 353 compatible, 47 incompatible; static HTML shows ~100 rows) and a 1.20.1 community list (Connector discussion 180, 8 incompatible, ~45 compatible); current front page is only the 26.2 round (Connector 3.1.0-beta.4, 2026-10-30)"
+Birdflop performance-dataset,https://github.com/birdflop/performance-dataset,none,2024,2026-12-07,dropped,metadata only; no call trees; no license
+bad-mod-tags,https://github.com/pyrohost/bad-mod-tags,MIT,2026-01,2026-12-07,dropped,23 entries; stale
+ModDex API,https://moddex.gg,non-commercial terms,,2026-12-07,dropped,terms
+modrinth-mcp,https://github.com/Arthurofox/modrinth-mcp,MIT,2026-12,2026-12-07,dropped,flawed bisect and crash parser
+mod-bisect-tool,https://github.com/Qendolin/mod-bisect-tool,MPL-2.0,2026-09,2026-12-07,idea,"multi-mod conflict search; bytecode dependencies; last push 2026-09-09, releases v2.1.0-pre4..pre7 (newest 2026-08-26), 19 stars"
+packwiz-nxt,https://github.com/leocov-dev/packwiz-nxt,MIT,,2026-12-07,idea,"version range and missing dependency edge cases; 1 star, pushed 2026-10-12"
+TipCL,https://github.com/wfwwq/TipCL,"MIT per GitHub API (7 stars, pushed 2026-12-05) but Crash.cs is a C# port with PCL-analyzer structure: do not copy rules",,2026-12-07,idea,crash signature ideas only; do not run
+minecraft-dev-mcp,https://github.com/MCDxAI/minecraft-dev-mcp,MIT,,2026-12-07,on-demand,decompile and mixin validation
+spark-analyzer,https://github.com/TeasOfficial/spark-analyzer,MIT,,2026-12-07,idea,per-window spike table
+Modpack-Dev wiki,https://github.com/Modpack-Dev-Knowledgebase/modpack-dev-wiki,MIT,2026-09,2026-12-07,mined,baselines (situational); diff scripts/useful_mods.json (88 mods) against each pack; ** marks C2ME and TerraBlenderFix; disagrees with PTFE on Particle Core and Structure Essentials
+Modkeel lab data,https://modkeel.com/data/client-bench.json,CC BY 4.0 (credit: Modkeel lab data),2026-10,2026-12-07,hint,"NVIDIA --enable-native-access FPS claim (one lab, one GTX 1650 laptop, n=4 per cell); pair API records no clashes, so not a conflict source"
+FTB-Modpack-Issues,https://github.com/FTBTeam/FTB-Modpack-Issues,none declared,,2026-12-07,on-demand,closed issues as reported crash to fix pairs for 1.20.1 and 1.21.1; store facts and URL only
+xenodeve performance-conflicts,https://github.com/xenodeve/minecraft-100day/blob/HEAD/docs/performance-conflicts.md,none declared,,2026-12-07,hint,"jar-disassembly findings on a Forge 1.20.1 pack (ImmediatelyFast x Oculus, off-heap buffer overflow, spark sampling traps); facts only"
+pelican-eggs minecraft,https://github.com/pelican-eggs/minecraft,MIT,2026-10-06,2026-12-07,tool,"stock Forge/NeoForge/Fabric startup lines (MaxRAMPercentage=95, no user_jvm_args.txt)"
+ServerPackCreator,https://github.com/Griefed/ServerPackCreator,LGPL-2.1,2026-12-06,2026-12-07,idea,"grinder rule: OOM, JVM never started and aborts before mod loading are not mod crashes; fallbackmodslist (572 client-only stems; 31 matched our jars, 4 disagree)"
+brucethemoose flag benchmarks,https://github.com/brucethemoose/Minecraft-Performance-Flags-Benchmarks,MIT,2024-07-31,2026-12-07,hint,"2022 Java 17 client runs; couleurm and mattlegro repos are forks (one source); prior only, README expects modest TPS and minimal FPS gains"
+nexa-patches,https://github.com/nexa-kr/nexa-patches,MIT,,2026-12-07,idea,"schema idea (fixed_in retires a row, untested version = unconfirmed); two NeoForge 1.21.1 conflicts"
+aislan11 modpack-analyzer,https://github.com/aislan11/minecraft-modpack-analyzer,MIT,2026-12-01,2026-12-07,idea,confirmed vs hypothesis labels; package to providing-library table idea; 0 stars
+Vanish-pixel mc-crash-analyzer,https://github.com/Vanish-pixel/mc-crash-analyzer,MIT,2026-11-29,2026-12-07,idea,8-9 anonymised test logs could become extra fixtures; its 20-row catalogue is covered by our signatures
+Crash Assistant,https://github.com/KostromDan/Crash-Assistant,All rights reserved (LicenseRef-KostromDan-MML-1.1.3),,2026-12-07,dropped,"check names only as a to-do list (hs_err DLLs, Oculus without Embeddium, Indium missing); never copy rules"
+One Bug Among Us,https://github.com/snowfish2871/one-bug-among-us,GPL-3.0,2026-11-01,2026-12-07,dropped,49 regex rules in zh-CN; GPL; we have 268 codex detectors plus our signatures
+HMCL CrashReportAnalyzer,https://github.com/HMCL-dev/HMCL,GPL-3.0,,2026-12-07,dropped,59 rules in 244 lines; category checklist only
+MCLA,https://github.com/GlobeMC/mcla,AGPL-3.0,2025-01,2026-12-07,dropped,stale; AGPL
+LoadModer,https://github.com/2Hafast8/LoadModer,GPL-3.0,2026-12-07,2026-12-07,dropped,1 star; mcscan bisect already has dependency closure
+Benchmark-Serverside,https://github.com/youyiMC/Benchmark-Serverside,GPL-3.0,,2026-12-07,dropped,"server main thread only, pinned to one NeoForge build; spark covers it"
+spark-profiler-mcp,https://github.com/Imanity-Software/spark-profiler-mcp,none (NOASSERTION),2026-06-29,2026-12-07,dropped,no license; our spark MCP already reads .sparkprofile
+MeowIce flags,https://github.com/MeowIce/meowice-flags,none,,2026-12-07,dropped,"Java 25+, GraalVM Enterprise, plugin servers; not for Forge 1.20.1"
+NotEnoughMods JSON,https://bot.notenoughmods.com/1.20.1.json,none (bot code MIT),2026-12,2026-12-07,dropped,"alive but tiny: 95 entries for 1.20.1, newest update 2026-12-06, no loader or side; Modrinth hash lookup is the real id source"
+mcmod.cn,https://www.mcmod.cn,CC BY-NC-SA 3.0 (footer),,2026-12-07,on-demand,"per-mod status (active, half-abandoned, stopped), loader-split versions and run environment; use for the mods of one pack, not as a crawl"
+Eclipse MAT,https://github.com/eclipse-mat/mat,EPL-2.0,,2026-12-07,idea,headless ParseHeapDump suspects and baseline diff for retained heap per package
+TheModHunter,https://themodhunter.com,not stated,,2026-12-07,hint,"MC 26.3 Fabric tests with declared method (Lithium -45% tick, FerriteCore no heap change with 14 mods); not our versions"
+OpenJDK JEP 519,https://openjdk.org/jeps/519,not stated (JEP text; facts only),2025,2026-12-07,mined,compact object headers: product in JDK 25; OpenJDK's measured heap and CPU reductions (java-version and performance notes)
+OpenJDK arguments.cpp,https://github.com/openjdk/jdk/blob/jdk-25-ga/src/hotspot/share/runtime/arguments.cpp,GPLv2+CPE (facts only),2025,2026-12-07,mined,special_jvm_flags table: when each JVM flag was deprecated or removed (basis of the jvm_* signatures and Test-JvmFlags.ps1)
+mcmod.cn post 6806,https://www.mcmod.cn/post/6806.html,CC BY-NC (own words only),,2026-12-07,hint,Java 25 JVM guide with claims and no measurements; stored as one mod-notes row marked claims
+CurseForge lithium-forge,https://www.curseforge.com/minecraft/mc-mods/lithium-forge,not stated,2020,2026-12-07,hint,last file 1.15.2: no Lithium for Forge 1.20.1 (Radium is the option)
+Observable (CurseForge page),https://www.curseforge.com/minecraft/mc-mods/observable,MPL-2.0,2025-06,2026-12-08,mined,No per-tick thresholds on the page; must be on the server; needs a Kotlin library mod
+OpenReport,,,,2026-12-08,dropped,Not found on CurseForge or Modrinth search (2026-12-08); the plan's modpackindex link was 403
+No-Client,,,,2026-12-08,dropped,No repository found by GitHub search (2026-12-08); the plan gives no URL
+ATM10 repository,https://github.com/AllTheMods/ATM-10,none (All Rights Reserved on CurseForge),2026-12-08,2026-12-08,mined,"Repo has configs, kubejs and a mod issue-page index, no server files; the server start scripts and user_jvm_args.txt are only in the ServerFiles zip on CurseForge (read 8.6 on 2026-12-08, see mod-notes.csv)"
+ATM10 ServerFiles 8.6,https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/download/9620727,All Rights Reserved,2026-11-14,2026-12-08,mined,"Official server defaults (start scripts, user_jvm_args.txt); read only, nothing run or copied into the repo"

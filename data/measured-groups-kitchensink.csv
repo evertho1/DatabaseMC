@@ -1,0 +1,19 @@
+group_id,jars,mods,live_heap_without_mb,saving_mb,baseline_mb,measured_with,notes
+baseline,0,"(pack as-is: 338 jars, lots 1 and 2 disabled)",5636,0,5636,full pack,"Fresh world, histogram method, two identical reads"
+magic-adventure,34,all of magic-b + magic-a below,3643,1993,5636,full pack,
+magic-b,22,magic-b1 + magic-b2,4140,1496,5636,full pack,
+magic-b2,15,apotheosis;curiotiab;enigmaticlegacy;everlastingabilities;inventorypets;lucky;mahoutsukai;origins;potionsmaster;reliquary;sereneseasons;silentgear;summoningrituals;tiab;toughasnails,4649,987,5636,full pack,
+magic-b1,7,botania;mythicbotany;ars_nouveau;bloodmagic;occultism;tconstruct;tcintegrations,4939,697,5636,full pack,
+magic-a,12,twilightforest;alexscaves;aether;iceandfire;ad_astra;rats;vampirism;naturalist;mutantmonsters;ghosts;immersive_aircraft;automobility,4713,923,5636,full pack,Dimension mods: an existing world will not load without them (DatapackLoadFailureScreen)
+tech,45,tech-a + tech-b,4406,1230,5636,full pack,
+tech-a,16,tech-a1 + tech-a2,4781,855,5636,full pack,
+tech-a2,9,immersiveengineering;ae2;megacells;refinedstorage;refinedstorageaddons;industrialforegoing;draconicevolution;cyclic;extrautilitiesreborn,5070,566,5636,full pack,
+tech-a1,7,create;copycats;effortlessbuilding;effortlessbuildingverticalcircles;mekanism;mekanismgenerators;mekanismtools,5212,424,5636,full pack,
+tech-b,29,"storage, utilities, ProjectE, Mystical Agriculture, etc. (tech minus tech-a)",,375,5636,derived (not measured),Not measured: tech minus tech-a
+deco-food,30,"deco-a + Croptopia, Farmer's Delight, Butcher's Delight, Cooking for Blockheads, diagonal blocks, food mods",4587,1049,5636,full pack,
+deco-a,15,bibliocraft;quark;mcw* (8 Macaw's jars);cfm;refurbished_furniture;supplementaries;amendments;securitycraft,4839,797,5636,full pack,
+rpg-weapons,34,"Spell Engine class mods (archers, wizards, paladins, rogues...), jewelry, relics, Spartan Weaponry/Shields, Simply Swords, Expanded Combat, Advanced Netherite, More Vanilla Armor, Artifacts...",3105,538,3643,magic-adventure already removed,Could not be measured on the full pack: the PC ran out of RAM 3 times
+ferritecore,1,ferritecore 6.0.1,3363,-791,2572,"main menu +60 s, 346 jars, Xmx7G, Java 17, 2026-12-08, 2 runs","dynamic_resources on. Negative: removing it RAISES the heap. Net of Radium, which takes over blockstate storage when FerriteCore is absent. Not comparable with the in-world rows above"
+ferritecore-dr-off,1,ferritecore 6.0.1,5130,-1551,3579,"main menu +60 s, 346 jars, Xmx7G, Java 17, 2026-12-08, 2 runs",dynamic_resources off in both arms
+modernfix-dynamic-resources,0,ModernFix mixin.perf.dynamic_resources (config),3579,-1007,2572,"main menu +60 s, 346 jars, Xmx7G, Java 17, 2026-12-08, 2 runs","FerriteCore on. without = option false. Menu only: models load on demand later (in world, 2026-12 run: -531 MB)"
+modernfix-dynamic-resources-no-fc,0,ModernFix mixin.perf.dynamic_resources (config),5130,-1767,3363,"main menu +60 s, 346 jars, Xmx7G, Java 17, 2026-12-08, 2 runs",FerriteCore removed in both arms

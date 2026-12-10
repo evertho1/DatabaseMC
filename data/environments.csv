@@ -1,0 +1,3 @@
+env_id,kind,cpu,gpu,gpu_driver,ram_gb,os,limits,notes
+laptop-rtx3050,client-pc,i5-12450H 8c/12t,RTX 3050 6GB Laptop,,15.8,Windows 11,,"Test PC for kitchensink (client benches and local test server). GPU driver at bench time not recorded. Other desktop apps (~3 GB) were open in the visual runs."
+playhosting-3gb,hosted-server,2 cores (200%),,,3,Linux (Pterodactyl Wings),fixed JVM command (no GC flags); shared inotify limit; slow disk writes seen,Fabric 1.21.1 server of smp121. Details in hosts/play-hosting.md
