@@ -1,0 +1,83 @@
+name: Conflict or crash
+description: Two mods that crash, clash, duplicate each other or hide a dependency.
+title: "[conflict] <mod a> + <mod b>"
+labels: ["data: conflict"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing! Fill in what you know and leave the rest empty.
+        **Do not post** server IPs, ports, passwords or player names.
+  - type: input
+    id: mod_a
+    attributes:
+      label: First mod (name and version)
+      placeholder: "Embeddium 0.3.31"
+    validations:
+      required: true
+  - type: input
+    id: mod_b
+    attributes:
+      label: Second mod (name and version)
+      description: Or the loader, if the mod clashes with the loader itself.
+      placeholder: "Entity Texture Features 7.0.2"
+    validations:
+      required: true
+  - type: input
+    id: mc
+    attributes:
+      label: Minecraft version(s)
+      placeholder: "1.20.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader(s)
+      multiple: true
+      options: [Forge, NeoForge, Fabric, Quilt]
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - crash (game or server stops)
+        - incompatible (refuses to load together, or breaks a feature)
+        - duplicate (both do the same thing)
+        - redundant (one already covers the other)
+        - performance (together they are slower)
+        - dependency (looks like a conflict, but one secretly needs the other)
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What happens
+      placeholder: "Startup mixin crash: 'Mixin apply failed ...'"
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix or workaround (if known)
+      placeholder: "Update ETF to 7.0.3, or remove one of them."
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: How do you know?
+      options:
+        - I tested it myself (tested)
+        - I read it in the mod's code (verified-in-source)
+        - Public bug report, linked below (reported)
+        - Mod page, wiki or curated list (documented)
+        - Deduced, not seen (inferred)
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Links, logs or crash report
+      description: Bug report URL, mod page, or the relevant part of the log. Paste long logs as a gist or attach a file.
+      render: text

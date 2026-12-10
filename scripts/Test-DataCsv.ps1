@@ -4,9 +4,11 @@
   BOM and CRLF flags, and the distinct values of each low-cardinality column (to spot enum typos).
 .EXAMPLE
   .\scripts\Test-DataCsv.ps1 -Dir data
+  Exits 1 when any file has a bad row, a BOM or CRLF line endings.
 #>
 param([string]$Dir)
 Add-Type -AssemblyName Microsoft.VisualBasic
+$failed = @()
 # Allowed values per file and column (';' lists are split). A value outside the list is reported as bad.
 $enums = @{
     'conflicts.csv' = @{ type = 'crash|incompatible|duplicate|redundant|performance|dependency'; confidence = 'tested|verified-in-source|reported|documented|inferred|unverified' }
@@ -40,6 +42,7 @@ foreach ($f in Get-ChildItem -LiteralPath $Dir -Filter *.csv) {
     $bytes = [IO.File]::ReadAllBytes($f.FullName)
     $bom = ($bytes.Length -ge 3 -and $bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -and $bytes[2] -eq 0xBF)
     $crlf = ([Text.Encoding]::UTF8.GetString($bytes) -match "`r`n")
+    if ($bad -or $bom -or $crlf) { $failed += $f.Name }
     "== $($f.Name): cols=$n rows=$rows bom=$bom crlf=$crlf bad=$($bad -join ' ')"
     foreach ($h in $hdr) {
         $d = $vals[$h]
@@ -47,3 +50,5 @@ foreach ($f in Get-ChildItem -LiteralPath $Dir -Filter *.csv) {
         else { "   $h : $($d.Count) distinct" }
     }
 }
+if ($failed) { "FAILED: $($failed -join ', ')"; exit 1 }
+"All CSVs ok"

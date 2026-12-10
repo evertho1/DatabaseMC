@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to contribute
+    url: https://github.com/evertho1/DatabaseMC/blob/main/CONTRIBUTING.md
+    about: What makes a good entry, and what never to post (IPs, passwords, player names).

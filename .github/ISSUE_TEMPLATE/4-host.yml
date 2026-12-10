@@ -1,0 +1,46 @@
+name: Host notes
+description: How a Minecraft server host behaves (panel, SFTP, RCON, startup flags, limits, problems).
+title: "[host] <host name>: <short topic>"
+labels: ["data: host"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        General facts only. **Never** post your server id, node name, IP, port, panel login or any password.
+  - type: input
+    id: host
+    attributes:
+      label: Host and plan
+      placeholder: "ExampleHost, 6 GB plan"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      multiple: true
+      options: [Panel / API, SFTP / SSH key, RCON / extra ports, Startup / JVM flags, Restart / crash detection, Disk / I/O, CPU / RAM limits, Backups, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: fact
+    attributes:
+      label: What you found
+      placeholder: "JVM flags are not editable; -Xmx is fixed at plan RAM minus 1 GB."
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Evidence
+      options:
+        - Verified on my own server (give the date below)
+        - Host's official docs (link below)
+        - Third-party guide or review (link below)
+    validations:
+      required: true
+  - type: input
+    id: detail
+    attributes:
+      label: Date or link
+      placeholder: "2026-12-08 / https://..."

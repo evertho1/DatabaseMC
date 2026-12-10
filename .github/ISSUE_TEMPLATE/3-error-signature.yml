@@ -1,0 +1,51 @@
+name: Error signature
+description: A log or crash line that always means the same thing, and its fix.
+title: "[error] <short description>"
+labels: ["data: error signature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These become regexes that `mcscan log` uses to explain logs automatically.
+        Remove player names, IPs and file paths with your user name from the log before pasting.
+  - type: textarea
+    id: log
+    attributes:
+      label: The log lines
+      description: The few lines that identify the problem, plus a little context around them.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Loader, Minecraft and Java versions
+      placeholder: "NeoForge 21.1.224, MC 1.21.1, Java 21"
+    validations:
+      required: true
+  - type: textarea
+    id: cause
+    attributes:
+      label: Cause
+      placeholder: "A required mod is not installed."
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix
+      placeholder: "Install the mod named in 'Mod ID' in the expected range."
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options: [fatal (does not start / crashes), error, warning, hint, info (harmless)]
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      description: Link to the code, docs or bug report that explains it.

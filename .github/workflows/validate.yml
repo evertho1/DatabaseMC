@@ -1,0 +1,23 @@
+name: Validate data
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: CSV format and allowed values
+        shell: powershell
+        run: .\scripts\Test-DataCsv.ps1 -Dir data
+      - name: Error signatures match their fixtures
+        run: python scripts/test_signatures.py

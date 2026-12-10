@@ -1,0 +1,59 @@
+name: Mod fact
+description: RAM or FPS cost, the real side (client/server), a config that helps, a gotcha.
+title: "[mod] <mod>: <short fact>"
+labels: ["data: mod note"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One fact per issue works best. Numbers need context: pack size, `-Xmx`, how you measured (see METHOD.md).
+        **Do not post** server IPs, ports, passwords or player names.
+  - type: input
+    id: mod
+    attributes:
+      label: Mod (name, mod id if you know it, version)
+      placeholder: "ModernFix (modernfix) 5.28.8"
+    validations:
+      required: true
+  - type: input
+    id: mc
+    attributes:
+      label: Minecraft version
+      placeholder: "1.20.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader
+      multiple: true
+      options: [Forge, NeoForge, Fabric, Quilt]
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options: [ram, fps, performance (server tick / TPS), side (client/server), config, dependency, compat, startup, worldgen, stability, error, log, gotcha, other]
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: The fact
+      placeholder: "mixin.perf.dynamic_resources=true cut live heap by ~530 MB in a 340-mod pack."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: How you know it. A measurement (with pack size and -Xmx), a test, a log line, the mod's code or a link.
+      placeholder: "Live heap A/B with jcmd GC.class_histogram, -Xmx7G, 2 runs each."
+    validations:
+      required: true
+  - type: input
+    id: pack
+    attributes:
+      label: Pack (optional)
+      description: A neutral label or a public pack name, e.g. "big-forge-120" or "All the Mods 9 0.3.2". Not your server's name.

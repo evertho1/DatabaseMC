@@ -14,6 +14,7 @@
   <a href="LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-3c4a5c?style=flat-square"></a>
   <a href="LICENSE-DATA"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-5fa04e?style=flat-square"></a>
   <img alt="Loaders: Forge, NeoForge, Fabric" src="https://img.shields.io/badge/loaders-Forge%20%C2%B7%20NeoForge%20%C2%B7%20Fabric-8b5e3c?style=flat-square">
+  <a href="CONTRIBUTING.md"><img alt="Contributions welcome" src="https://img.shields.io/badge/contributions-welcome-c9a36b?style=flat-square"></a>
 </p>
 
 ---
@@ -22,6 +23,15 @@ Gathered while optimizing real packs: how heavy each mod is, which side it runs 
 
 > [!NOTE]
 > This repo holds **data**. The full method (how to measure, test and decide) is kept in separate private notes; [`METHOD.md`](METHOD.md) and [`SHADERS.md`](SHADERS.md) summarize what the numbers mean so the data can be read on its own. Pack names (`kitchensink`, `smp121`) are neutral labels for the packs measured.
+
+## Contributing
+
+**Modpack makers, server admins and mod authors: your findings belong here.** Every conflict, side mistake, RAM figure or log line you add saves someone else the same hours of testing.
+
+- **No Git needed:** [open an issue](../../issues/new/choose) and pick a form (conflict or crash, mod fact, error signature, host notes, correction). Leave empty what you do not know.
+- **Comfortable with Git:** edit the CSV in `data/` and open a pull request. CI validates it.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for what makes a good entry, and never post IPs, passwords or player names.
 
 ## Layout
 
@@ -118,7 +128,10 @@ Three kinds. Never mix them up:
 
 Before leaving a "client-only" mod off a server, or a "server-only" mod off a client, check that it does not register items, blocks or network packets. One "optional on client" mod registered items and blocked login.
 
-## Adding a new pack
+## Adding a whole pack (maintainers)
+
+For a full pack study. Single facts go through an issue or a small PR (see [Contributing](#contributing)).
+
 
 1. `scripts\Count-JarContent.ps1 -ModsDir <pack>\mods -Csv counts.csv`, then merge new versions into `data/mods.csv` (key: `mod_id` + `version` + `mc_version` + `loader`) and add an `in_pack_<pack>` column.
 2. Optimize the pack (static weight ranking first, then live-heap A/B per group; see `METHOD.md`).
