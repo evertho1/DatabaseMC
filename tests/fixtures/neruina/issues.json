@@ -1,0 +1,35 @@
+[
+ {
+  "number": 10,
+  "title": "Auto Report [examplemobs] (Nov 2, 2026 - 10:00:00 AM)",
+  "created_at": "2026-11-02T10:00:05Z",
+  "body": "## Report:\n```\n---- Minecraft Crash Report ----\n// Synthetic sample written for DatabaseMC tests.\n\nTime: 2026-11-02 10:00:00\nDescription: Ticking Entity\n\njava.lang.NullPointerException: Cannot invoke \"Object.hashCode()\" because \"key\" is null\n\tat TRANSFORMER/examplemobs@2.1.0/com.example.mobs.entity.Ghoul.aiStep(Ghoul.java:120) ~[examplemobs-2.1.0.jar%23101!/:?] {re:classloading}\n\tat TRANSFORMER/minecraft@1.20.1/net.minecraft.world.entity.LivingEntity.tick(LivingEntity.java:2296) ~[server-1.20.1.jar%23200!/:?]\n\tat TRANSFORMER/minecraft@1.20.1/net.minecraft.world.entity.Mob.tick(Mob.java:760) ~[server-1.20.1.jar%23200!/:?]\n\tat TRANSFORMER/minecraft@1.20.1/net.minecraft.server.level.ServerLevel.tickNonPassenger(ServerLevel.java:693) ~[server-1.20.1.jar%23200!/:?]\n\nA detailed walkthrough of the error, its code path and all known details is as follows:\n---------------------------------------------------------------------------------------\n\n-- Source: Ghoul --\nDetails:\n\tMessage: java.lang.NullPointerException\n\tEntity Type: examplemobs:ghoul (com.example.mobs.entity.Ghoul)\n\tEntity ID: 4512\n\tEntity Name: Ghoul\n\tEntity's Exact location: 12.50, 64.00, -30.50\n\n-- System Details --\nDetails:\n\tMinecraft Version: 1.20.1\n\tJava Version: 17.0.9, Eclipse Adoptium\n\tForge: net.minecraftforge:47.2.0\n\tMod List: \n\t\texamplemobs-2.1.0.jar                             |Example Mobs                  |examplemobs                   |2.1.0               |DONE      |Manifest: NOSIGNATURE\n\t\tforge-1.20.1-47.2.0-universal.jar                 |Forge                         |forge                         |47.2.0              |DONE      |Manifest: NOSIGNATURE\n\n```\n"
+ },
+ {
+  "number": 11,
+  "title": "Auto Report [examplemobs, otherlib] (2 nov. 2026 - 11:00:00)",
+  "created_at": "2026-11-03T11:00:05Z",
+  "body": "## Associated Issues:\n- [otherlib](https://github.com/example/otherlib/issues/5)\n\n## Report:\n```\n---- Minecraft Crash Report ----\n// Synthetic sample written for DatabaseMC tests.\n\nTime: 2026-11-02 10:00:00\nDescription: Ticking Entity\n\njava.lang.NullPointerException: Cannot invoke \"Object.hashCode()\" because \"key\" is null\n\tat TRANSFORMER/examplemobs@2.1.0/com.example.mobs.entity.Ghoul.aiStep(Ghoul.java:121) ~[examplemobs-2.1.0.jar%23101!/:?] {re:classloading}\n\tat TRANSFORMER/minecraft@1.20.1/net.minecraft.world.entity.LivingEntity.tick(LivingEntity.java:2296) ~[server-1.20.1.jar%23200!/:?]\n\tat TRANSFORMER/minecraft@1.20.1/net.minecraft.world.entity.Mob.tick(Mob.java:761) ~[server-1.20.1.jar%23200!/:?]\n\tat TRANSFORMER/minecraft@1.20.1/net.minecraft.server.level.ServerLevel.tickNonPassenger(ServerLevel.java:693) ~[server-1.20.1.jar%23200!/:?]\n\nA detailed walkthrough of the error, its code path and all known details is as follows:\n---------------------------------------------------------------------------------------\n\n-- Source: Ghoul --\nDetails:\n\tMessage: java.lang.NullPointerException\n\tEntity Type: examplemobs:ghoul (com.example.mobs.entity.Ghoul)\n\tEntity ID: 4512\n\tEntity Name: Ghoul\n\tEntity's Exact location: 12.50, 64.00, -30.50\n\n-- System Details --\nDetails:\n\tMinecraft Version: 1.20.1\n\tJava Version: 17.0.9, Eclipse Adoptium\n\tForge: net.minecraftforge:47.2.0\n\tMod List: \n\t\texamplemobs-2.1.0.jar                             |Example Mobs                  |examplemobs                   |2.1.0               |DONE      |Manifest: NOSIGNATURE\n\t\tforge-1.20.1-47.2.0-universal.jar                 |Forge                         |forge                         |47.2.0              |DONE      |Manifest: NOSIGNATURE\n\n```\n"
+ },
+ {
+  "number": 12,
+  "title": "Auto Report [examplepipes] (Nov 20, 2026 - 6:00:00 PM)",
+  "created_at": "2026-11-20T18:00:05Z",
+  "body": "## Report:\n\n[Full Crash Report](https://gist.github.com/someone/0123456789abcdef0123) - Content was too long for an issue body\n",
+  "_gists": {
+   "0123456789abcdef0123": "```\n---- Minecraft Crash Report ----\n// Synthetic sample written for DatabaseMC tests.\n\nTime: 2026-11-20 18:00:00\nDescription: Ticking BlockEntity\n\njava.lang.IllegalStateException: Invalid slot\n\tat net.minecraft.class_1263.method_5438(class_1263.java:40) ~[client-intermediary.jar:?]\n\tat net.minecraft.class_2586.handler$zza000$examplepipes$onTick(class_2586.java:1012) ~[client-intermediary.jar:?]\n\tat com.example.pipes.block.PipeBlockEntity.lambda$tick$3(PipeBlockEntity.java:88) ~[examplepipes-1.4.jar:?]\n\tat net.minecraft.class_1937.method_18471(class_1937.java:500) ~[client-intermediary.jar:?]\n\n-- Block entity being ticked --\nDetails:\n\tName: examplepipes:pipe // com.example.pipes.block.PipeBlockEntity\n\tBlock: Block{examplepipes:pipe}[facing=north]\n\n-- System Details --\nDetails:\n\tMinecraft Version: 1.21.1\n\tFabric Mods: \n\t\texamplepipes: Example Pipes 1.4.0\n\t\tfabricloader: Fabric Loader 0.16.9\n\n```"
+  }
+ },
+ {
+  "number": 13,
+  "title": "Auto Report [unknown] (Nov 21, 2026 - 1:00:00 PM)",
+  "created_at": "2026-11-21T13:00:05Z",
+  "body": "## Report:\n```\nnot a crash report\n```\n"
+ },
+ {
+  "number": 14,
+  "title": "Auto Report [examplepipes] (Nov 22, 2026 - 1:00:00 PM)",
+  "created_at": "2026-11-22T13:00:05Z",
+  "body": "## Report:\n\n[Full Crash Report](https://gist.github.com/someone/fedcba9876543210fedc) - Content was too long for an issue body\n"
+ }
+]

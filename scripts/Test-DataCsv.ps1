@@ -19,6 +19,8 @@ $enums = @{
     'flags.csv'     = @{ flag = 'fake|ai-generated|redundant|harmful|stale|ineffective'; loaders = 'forge|neoforge|fabric|quilt|any' }
     'baselines.csv' = @{ loader = 'forge|neoforge|fabric|quilt'; side = 'client|server|both'; tier = 'core|optional|user|situational|tool' }
     'mod-cost.csv'  = @{ loader = 'forge|neoforge|fabric|quilt'; side_measured = 'client|server' }
+    'neruina-reports.csv' = @{ cause_type = 'entity|block_entity|block_state|item_stack|unknown'; loaders = 'forge|neoforge|fabric|quilt' }
+    'neruina-reports-skipped.csv' = @{ reason = 'no_report|no_stack_trace|gist_failed' }
 }
 foreach ($f in Get-ChildItem -LiteralPath $Dir -Filter *.csv) {
     $p = New-Object Microsoft.VisualBasic.FileIO.TextFieldParser($f.FullName, [Text.Encoding]::UTF8)

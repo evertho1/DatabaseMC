@@ -50,11 +50,14 @@ data/
   environments.csv            the machines measurements come from
   modpacks.csv                packs worked on
   sources.csv                 external sources and tools: license, last read, kept or dropped
+  neruina-reports.csv         ticking errors reported through Neruina, one row per distinct stack trace
+  neruina-reports-skipped.csv Neruina issues that gave no row, and why
 docs/
   diagnosis-loop.md           order of work and guard rules
   plan-review.md              what was adopted or rejected from the 2026-12-07 expansion plan
   test-plan.md                what still has to be proven
 tests/fixtures/errors/        one sample log per signature
+tests/fixtures/neruina/       synthetic Neruina issues for the importer test
 packs/<pack>.md               write-up of one pack: what was disabled, results, conclusions
 hosts/<host>.md               one file per server host (Kinetic, BisectHosting, Play.hosting): panel, API, SFTP,
                               RCON, startup limits, problems seen. Start at hosts/README.md
@@ -65,6 +68,8 @@ scripts/
   Test-DataCsv.ps1            validates every CSV in data/ (column count, enum values)
   test_signatures.py          each fixture must hit its own signature and no other
   modrinth_check.py           declared incompatibilities and side labels of a mods folder, by file hash
+  neruina_import.py           imports Neruina auto-reports from GitHub into data/neruina-reports.csv
+  test_neruina_import.py      offline check of the importer on tests/fixtures/neruina/
 METHOD.md                     what the measured numbers mean + where the method lives
 SHADERS.md                    shader findings in short + pointers
 assets/icon.svg               repo icon (assets/icon-512.png for avatars and previews)
@@ -112,6 +117,13 @@ Shared columns use the same names everywhere: `mod_id` (the loader's mod id), `m
 | `baselines.side` | `both`, `client`, `server` |
 | `shaders.fps_avg`, `fps_1pct_low` | `min-max` of two 15 s benches at the same spot |
 | `mod-cost.side_measured` | `client` (client with its own singleplayer world, so server data counts too) or `server` (dedicated server). `delta_mb` = median `with_mod_mb` - median `baseline_mb`; `spread_mb` = the larger max-min of the two arms; `mod_id` of an arm with only libraries joins their ids with `+` |
+| `neruina-reports.cause_type` | what Neruina suspended: `entity`, `block_entity`, `block_state`, `item_stack`, `unknown` |
+| `neruina-reports.trace_id` | first 12 hex of the SHA-1 of the exception class + the first 15 stack frames, line numbers, jar names and lambda/mixin-handler numbers removed. Same trace, same row |
+| `neruina-reports.mod_ids` | mods Neruina suspected (from its issue title), `;` list. A suspect is not proof: libraries in the trace are listed too |
+| `neruina-reports.top_frame` | first frame outside Java, Minecraft, the loaders and Neruina (a mixin handler counts as the mod's), as `class.method` |
+| `neruina-reports.mod_versions` | `modid@version` of the suspected mods, from the report's mod list |
+| `neruina-reports.issues`, `source` | issue numbers in Bawnorton/NeruinaAutoReports; `source` links the first one |
+| `neruina-reports-skipped.reason` | `no_report` (no crash report in the issue), `no_stack_trace` (report without a trace), `gist_failed` (the report is in a gist that did not load; retried on the next run) |
 
 **Library side rule.** A library's side follows the mods that depend on it: it is optional on each side and required only where a dependent mod is installed. Example: CreativeCore runs on client or server; with only AmbientSounds (client-only) installed, the server needs neither. So `side` of a library is true for the pack it was checked in: recheck the dependents (`mods.toml`) in every new pack. Do not leave an unused library on a server without checking its network channel: some reject clients that lack the mod.
 
@@ -126,6 +138,15 @@ Three kinds. Never mix them up:
 `weight_score` spots block-variant mods well (Chipped 13,968, Decocraft 7,976, Wallpapercraft 4,881) but misses item-heavy mods with few blocks (Silent Gear) and mods whose weight is code or runtime data (Cobblemon's JS battle engine, GeckoLib animations).
 
 Before leaving a "client-only" mod off a server, or a "server-only" mod off a client, check that it does not register items, blocks or network packets. One "optional on client" mod registered items and blocked login.
+
+## Neruina auto-reports
+
+[Neruina](https://github.com/Bawnorton/Neruina) (MIT) stops an entity, block entity, block or item that throws every tick from crashing the world, and its in-game **Report** button opens an issue in [Bawnorton/NeruinaAutoReports](https://github.com/Bawnorton/NeruinaAutoReports) with the crash report. `scripts/neruina_import.py` reads those issues through the GitHub API and keeps one row per distinct stack trace in `data/neruina-reports.csv`: suspected mods, what ticked, exception class, the first mod frame, versions, loaders, report count, dates and the issue link.
+
+- **What it covers:** ticking errors only, from players who pressed Report. No startup crashes, mixin failures, OOMs or conflicts between two mods unless one of them threw while ticking.
+- **What it keeps:** facts and links. NeruinaAutoReports declares no license, so no crash-report text is copied. Exception messages, positions, entity names and full mod lists stay out: they can hold player or world details.
+- **Confidence:** a row is a public report (`reported` in `conflicts.csv` terms). Before turning a row into a conflict or a mod note, open the issue and check the trace.
+- **How it runs:** the `Import Neruina reports` workflow runs every Monday (or by hand from the Actions tab) and opens a pull request when there is something new. By hand: `python scripts/neruina_import.py` (new issues only) or `--full` (everything). Set `GITHUB_TOKEN` to raise the API limit from 60 to 5,000 calls an hour.
 
 ## Adding a whole pack (maintainers)
 
