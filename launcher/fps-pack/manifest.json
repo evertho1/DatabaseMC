@@ -1,0 +1,819 @@
+{
+  "format": 1,
+  "blocked_by_any": [
+    "optifine",
+    "optifabric",
+    "vulkanmod",
+    "sinytraconnector",
+    "connector1",
+    "connector2"
+  ],
+  "entries": [
+    {
+      "loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "mc_min": "1.18.2",
+      "mc_max": "1.18.2",
+      "roles": [
+        {
+          "name": "renderizador",
+          "candidates": [
+            "sodium"
+          ],
+          "covered_by": [
+            "sodium",
+            "embeddium",
+            "rubidium",
+            "magnesium",
+            "xenon",
+            "celeritas",
+            "optifine",
+            "vulkanmod"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod",
+            "canvasrenderer",
+            "canvasfabric",
+            "enhancedblockentities",
+            "immersiveportals"
+          ]
+        },
+        {
+          "name": "API de renderização do Sodium",
+          "candidates": [
+            "indium"
+          ],
+          "covered_by": [
+            "indium"
+          ],
+          "blocked_by": [
+            "embeddium"
+          ],
+          "after": "sodium"
+        },
+        {
+          "name": "lógica do jogo",
+          "candidates": [
+            "lithium"
+          ],
+          "covered_by": [
+            "lithium",
+            "canary",
+            "radium"
+          ],
+          "blocked_by": [
+            "asyncfabric",
+            "asyncneoforge"
+          ]
+        },
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "mc_min": "1.19.2",
+      "mc_max": "1.19.2",
+      "roles": [
+        {
+          "name": "renderizador",
+          "candidates": [
+            "sodium"
+          ],
+          "covered_by": [
+            "sodium",
+            "embeddium",
+            "rubidium",
+            "magnesium",
+            "xenon",
+            "celeritas",
+            "optifine",
+            "vulkanmod"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod",
+            "canvasrenderer",
+            "canvasfabric",
+            "enhancedblockentities",
+            "immersiveportals"
+          ]
+        },
+        {
+          "name": "API de renderização do Sodium",
+          "candidates": [
+            "indium"
+          ],
+          "covered_by": [
+            "indium"
+          ],
+          "blocked_by": [
+            "embeddium"
+          ],
+          "after": "sodium"
+        },
+        {
+          "name": "lógica do jogo",
+          "candidates": [
+            "lithium"
+          ],
+          "covered_by": [
+            "lithium",
+            "canary",
+            "radium"
+          ],
+          "blocked_by": [
+            "asyncfabric",
+            "asyncneoforge"
+          ]
+        },
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "fabric"
+      ],
+      "mc_min": "1.20.1",
+      "mc_max": "1.20.1",
+      "roles": [
+        {
+          "name": "renderizador",
+          "candidates": [
+            "sodium"
+          ],
+          "covered_by": [
+            "sodium",
+            "embeddium",
+            "rubidium",
+            "magnesium",
+            "xenon",
+            "celeritas",
+            "optifine",
+            "vulkanmod"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod",
+            "canvasrenderer",
+            "canvasfabric",
+            "enhancedblockentities",
+            "immersiveportals"
+          ]
+        },
+        {
+          "name": "API de renderização do Sodium",
+          "candidates": [
+            "indium"
+          ],
+          "covered_by": [
+            "indium"
+          ],
+          "blocked_by": [
+            "embeddium"
+          ],
+          "after": "sodium"
+        },
+        {
+          "name": "lógica do jogo",
+          "candidates": [
+            "lithium"
+          ],
+          "covered_by": [
+            "lithium",
+            "canary",
+            "radium"
+          ],
+          "blocked_by": [
+            "asyncfabric",
+            "asyncneoforge"
+          ]
+        },
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        },
+        {
+          "name": "desenho da interface",
+          "candidates": [
+            "immediatelyfast"
+          ],
+          "covered_by": [
+            "immediatelyfast"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod"
+          ]
+        },
+        {
+          "name": "entidades escondidas",
+          "candidates": [
+            "entityculling"
+          ],
+          "covered_by": [
+            "entityculling"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod"
+          ]
+        }
+      ],
+      "configs": [
+        {
+          "for": "modernfix",
+          "path": "config/modernfix-mixins.properties",
+          "file": "configs/modernfix-mixins.properties",
+          "sha256": "1f100ab2872f05ea8140e61790ab4d548546bdddba9418a12e6e677610594a75",
+          "set": [
+            "mixin.perf.dynamic_resources=true"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "quilt"
+      ],
+      "mc_min": "1.20.1",
+      "mc_max": "1.20.1",
+      "roles": [
+        {
+          "name": "renderizador",
+          "candidates": [
+            "sodium"
+          ],
+          "covered_by": [
+            "sodium",
+            "embeddium",
+            "rubidium",
+            "magnesium",
+            "xenon",
+            "celeritas",
+            "optifine",
+            "vulkanmod"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod",
+            "canvasrenderer",
+            "canvasfabric",
+            "enhancedblockentities",
+            "immersiveportals"
+          ]
+        },
+        {
+          "name": "API de renderização do Sodium",
+          "candidates": [
+            "indium"
+          ],
+          "covered_by": [
+            "indium"
+          ],
+          "blocked_by": [
+            "embeddium"
+          ],
+          "after": "sodium"
+        },
+        {
+          "name": "lógica do jogo",
+          "candidates": [
+            "lithium"
+          ],
+          "covered_by": [
+            "lithium",
+            "canary",
+            "radium"
+          ],
+          "blocked_by": [
+            "asyncfabric",
+            "asyncneoforge"
+          ]
+        },
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        },
+        {
+          "name": "desenho da interface",
+          "candidates": [
+            "immediatelyfast"
+          ],
+          "covered_by": [
+            "immediatelyfast"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod"
+          ]
+        },
+        {
+          "name": "entidades escondidas",
+          "candidates": [
+            "entityculling"
+          ],
+          "covered_by": [
+            "entityculling"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "mc_min": "1.21.1",
+      "mc_max": "26.2",
+      "roles": [
+        {
+          "name": "renderizador",
+          "candidates": [
+            "sodium"
+          ],
+          "covered_by": [
+            "sodium",
+            "embeddium",
+            "rubidium",
+            "magnesium",
+            "xenon",
+            "celeritas",
+            "optifine",
+            "vulkanmod"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod",
+            "canvasrenderer",
+            "canvasfabric",
+            "enhancedblockentities",
+            "immersiveportals"
+          ]
+        },
+        {
+          "name": "lógica do jogo",
+          "candidates": [
+            "lithium"
+          ],
+          "covered_by": [
+            "lithium",
+            "canary",
+            "radium"
+          ],
+          "blocked_by": [
+            "asyncfabric",
+            "asyncneoforge"
+          ]
+        },
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        },
+        {
+          "name": "desenho da interface",
+          "candidates": [
+            "immediatelyfast"
+          ],
+          "covered_by": [
+            "immediatelyfast"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod"
+          ]
+        },
+        {
+          "name": "entidades escondidas",
+          "candidates": [
+            "entityculling"
+          ],
+          "covered_by": [
+            "entityculling"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "forge"
+      ],
+      "mc_min": "1.16.5",
+      "mc_max": "1.16.5",
+      "roles": [
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "forge"
+      ],
+      "mc_min": "1.18.2",
+      "mc_max": "1.18.2",
+      "roles": [
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "forge"
+      ],
+      "mc_min": "1.19.2",
+      "mc_max": "1.19.2",
+      "roles": [
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "forge"
+      ],
+      "mc_min": "1.20.1",
+      "mc_max": "1.20.1",
+      "roles": [
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        },
+        {
+          "name": "desenho da interface",
+          "candidates": [
+            "immediatelyfast"
+          ],
+          "covered_by": [
+            "immediatelyfast"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod"
+          ]
+        },
+        {
+          "name": "entidades escondidas",
+          "candidates": [
+            "entityculling"
+          ],
+          "covered_by": [
+            "entityculling"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod",
+            "embeddium",
+            "rubidium",
+            "magnesium"
+          ]
+        }
+      ],
+      "configs": [
+        {
+          "for": "modernfix",
+          "path": "config/modernfix-mixins.properties",
+          "file": "configs/modernfix-mixins.properties",
+          "sha256": "1f100ab2872f05ea8140e61790ab4d548546bdddba9418a12e6e677610594a75",
+          "set": [
+            "mixin.perf.dynamic_resources=true"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "neoforge"
+      ],
+      "mc_min": "1.20.1",
+      "mc_max": "1.20.1",
+      "roles": [
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        },
+        {
+          "name": "desenho da interface",
+          "candidates": [
+            "immediatelyfast"
+          ],
+          "covered_by": [
+            "immediatelyfast"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod"
+          ]
+        },
+        {
+          "name": "entidades escondidas",
+          "candidates": [
+            "entityculling"
+          ],
+          "covered_by": [
+            "entityculling"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod",
+            "embeddium",
+            "rubidium",
+            "magnesium"
+          ]
+        }
+      ]
+    },
+    {
+      "loaders": [
+        "neoforge"
+      ],
+      "mc_min": "1.21.1",
+      "mc_max": "26.2",
+      "roles": [
+        {
+          "name": "memória",
+          "candidates": [
+            "ferrite-core"
+          ],
+          "covered_by": [
+            "ferritecore"
+          ],
+          "blocked_by": []
+        },
+        {
+          "name": "carregamento e correções",
+          "candidates": [
+            "modernfix"
+          ],
+          "covered_by": [
+            "modernfix"
+          ],
+          "blocked_by": [
+            "dashloader",
+            "ebebackforged"
+          ]
+        },
+        {
+          "name": "desenho da interface",
+          "candidates": [
+            "immediatelyfast"
+          ],
+          "covered_by": [
+            "immediatelyfast"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod"
+          ]
+        },
+        {
+          "name": "entidades escondidas",
+          "candidates": [
+            "entityculling"
+          ],
+          "covered_by": [
+            "entityculling"
+          ],
+          "blocked_by": [
+            "optifine",
+            "optifabric",
+            "vulkanmod",
+            "embeddium",
+            "rubidium",
+            "magnesium"
+          ]
+        }
+      ]
+    }
+  ]
+}
