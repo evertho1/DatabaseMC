@@ -21,3 +21,5 @@ jobs:
         run: .\scripts\Test-DataCsv.ps1 -Dir data
       - name: Error signatures match their fixtures
         run: python scripts/test_signatures.py
+      - name: Neruina importer parses its fixtures
+        run: python scripts/test_neruina_import.py
