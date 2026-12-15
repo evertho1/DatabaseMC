@@ -72,6 +72,7 @@ def _get(url, token):
             if e.code in (403, 429) and attempt < 2 and e.headers.get("Retry-After"):
                 time.sleep(min(int(e.headers["Retry-After"]), 60))
                 continue
+            print(f"GitHub answered {e.code} for {url}: {e.read()[:300].decode('utf-8', 'replace')}")
             raise
 
 
@@ -100,6 +101,8 @@ def fetch_issues(token):
         for it in batch:
             if "pull_request" not in it:
                 yield it
+        if len(batch) < 100:  # last page; asking past it can get a 422
+            return
         page += 1
 
 
