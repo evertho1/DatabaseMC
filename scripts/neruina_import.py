@@ -55,7 +55,7 @@ RID = r"[a-z0-9_.-]+:[a-z0-9_./-]+"
 RE_DESC = re.compile(r"^Description: Ticking (.+?)\s*$", re.M)
 RE_EXC = re.compile(r"^\s*((?:[A-Za-z_$][\w$]*\.)+[A-Za-z_$][\w$]*)(?::\s.*)?$")
 RE_FRAME = re.compile(r"^\s*at\s+(?:\S*/)?([\w$.<>-]+)\.([\w$<>-]+)\(")
-RE_GIST = re.compile(r"https://gist\.github\.com/(?:[\w-]+/)?([0-9a-f]{20,40})")
+RE_GIST = re.compile(r"https://gist\.github\.com/(?:([\w-]+)/)?([0-9a-f]{20,40})")
 RE_CODE = re.compile(r"```[^\n]*\n(.*?)```", re.S)
 
 
@@ -76,11 +76,25 @@ def _get(url, token):
 
 
 def fetch_issues(token):
-    """Every issue of the repo, oldest first (pull requests left out)."""
+    """Every issue of the repo, oldest first (pull requests left out).
+
+    The Actions GITHUB_TOKEN is scoped to this repo and can get an empty list for
+    another repo's issues. The repo is public, so on an empty or refused first page
+    the listing goes on without the token (60 calls an hour is plenty for ~10 pages).
+    """
     page = 1
     while True:
-        batch = _get(f"{API}/repos/{REPO}/issues?state=all&sort=created&direction=asc"
-                     f"&per_page=100&page={page}", token)
+        url = f"{API}/repos/{REPO}/issues?state=all&sort=created&direction=asc&per_page=100&page={page}"
+        try:
+            batch = _get(url, token)
+        except urllib.error.HTTPError as e:
+            if page != 1 or not token or e.code not in (401, 403, 404):
+                raise
+            batch = None
+        if page == 1 and token and not batch:
+            print("listing with the token gave nothing; listing without it")
+            token = None
+            batch = _get(url, None)
         if not batch:
             return
         for it in batch:
@@ -89,7 +103,14 @@ def fetch_issues(token):
         page += 1
 
 
-def fetch_gist(gist_id, token):
+def fetch_gist(owner, gist_id, token):
+    """Crash report text of a gist. The raw address needs no API call, so it does not
+    use up the API limit; the API is only asked when the link has no owner."""
+    if owner:
+        with urllib.request.urlopen(urllib.request.Request(
+                f"https://gist.githubusercontent.com/{owner}/{gist_id}/raw",
+                headers={"User-Agent": "DatabaseMC-neruina-import"}), timeout=60) as r:
+            return r.read().decode("utf-8", "replace")
     g = _get(f"{API}/gists/{gist_id}", token)
     for f in g.get("files", {}).values():
         if f.get("truncated") and f.get("raw_url", "").startswith("https://gist.githubusercontent.com/"):
@@ -192,7 +213,7 @@ def parse_issue(issue, gist_reader):
         g = RE_GIST.search(body)
         if g:
             try:
-                text = gist_reader(g.group(1))
+                text = gist_reader(g.group(1), g.group(2))
             except Exception:  # network or API error: retry on a later run
                 return None, "gist_failed"
             if text is None:
@@ -276,13 +297,14 @@ def main():
         gists = {}
         for it in issues:
             gists.update(it.pop("_gists", {}))
-        gist_reader = gists.get
+        gist_reader = lambda owner, gid: gists.get(gid)
     else:
         issues = fetch_issues(token)
-        gist_reader = lambda gid: fetch_gist(gid, token)
+        gist_reader = lambda owner, gid: fetch_gist(owner, gid, token)
 
-    added = new_skips = 0
+    added = new_skips = seen = 0
     for it in issues:
+        seen += 1
         n = int(it["number"])
         if n in done:
             continue
@@ -295,10 +317,14 @@ def main():
             skipped[str(n)] = {"issue": str(n), "reason": reason, "date": (it.get("created_at") or "")[:10]}
             new_skips += 1
 
+    if a.full and not seen:
+        sys.exit("no issues were read: nothing written (check the API answer above)")
+
     ordered = sorted(rows.values(), key=lambda r: (r["first_seen"], r["trace_id"]))
     write_csv(out, COLUMNS, ordered)
     write_csv(skipped_path, SKIP_COLUMNS, sorted(skipped.values(), key=lambda s: int(s["issue"])))
-    print(f"{added} reports imported, {new_skips} skipped; {len(rows)} distinct traces in {out.name}")
+    print(f"{seen} issues read, {added} reports imported, {new_skips} skipped; "
+          f"{len(rows)} distinct traces in {out.name}")
 
 
 if __name__ == "__main__":
